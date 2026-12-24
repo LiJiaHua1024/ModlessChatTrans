@@ -299,7 +299,7 @@ def start_translation(config):
         threading.Thread(target=ensure_litellm_loaded, daemon=True).start()
     if ServiceType.TRADITIONAL in services_to_load:
         threading.Thread(target=ensure_ts_loaded, daemon=True).start()
-    if _needs_traditional_auto_detector(config):
+    if _needs_language_detector(config):
         from modless_chat_trans.language_detector import preload_language_detector
         preload_language_detector()
 
@@ -342,10 +342,14 @@ def _is_auto_lang(language: str | None) -> bool:
     return not cleaned or cleaned == "auto"
 
 
-def _needs_traditional_auto_detector(cfg) -> bool:
-    """判断当前配置是否启用了传统翻译的 auto 源语言检测。"""
+def _needs_language_detector(cfg) -> bool:
+    """判断当前配置是否需要本地 lect 检测器（同语种跳过、非语言过滤或传统翻译 auto）。"""
     from modless_chat_trans.config import ServiceType
 
+    if getattr(cfg.message_capture, "skip_same_language", True):
+        return True
+    if getattr(cfg.message_capture, "filter_non_linguistic", True):
+        return True
     if (
         cfg.player_translation.service_type == ServiceType.TRADITIONAL
         and _is_auto_lang(cfg.message_capture.source_language)
@@ -359,6 +363,10 @@ def _needs_traditional_auto_detector(cfg) -> bool:
     ):
         return True
     return False
+
+
+# 兼容旧函数名引用
+_needs_traditional_auto_detector = _needs_language_detector
 
 
 def _start_background_preload(cfg):
@@ -382,7 +390,7 @@ def _start_background_preload(cfg):
                 ensure_litellm_loaded()
             if ServiceType.TRADITIONAL in services_to_load:
                 ensure_ts_loaded()
-            if _needs_traditional_auto_detector(cfg):
+            if _needs_language_detector(cfg):
                 from modless_chat_trans.language_detector import preload_language_detector
                 preload_language_detector()
         except Exception as _preload_exc:

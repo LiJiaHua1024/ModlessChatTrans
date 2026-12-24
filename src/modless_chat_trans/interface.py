@@ -49,6 +49,7 @@ from modless_chat_trans.config import (
 from modless_chat_trans.message_classifier import (
     JEV_PROVIDER_DEFAULTS, FAILURE_THRESHOLD, PAUSE_SECONDS
 )
+from modless_chat_trans.language_detector import LLM_LANGUAGE_SUGGESTIONS
 from modless_chat_trans.translator import (
     service_supported_languages,
     TRADITIONAL_SERVICES,
@@ -426,12 +427,58 @@ class MessageCaptureInterface(QFrame):
         if self.config and hasattr(self.config, 'message_capture'):
             self.replace_garbled_check.setChecked(self.config.message_capture.replace_garbled_chars)
 
+        # 跳过同语种消息翻译
+        skip_same_lang_layout = QHBoxLayout()
+        skip_same_lang_layout.setSpacing(5)
+
+        self.skip_same_lang_check = CheckBox(_('跳过同语种消息翻译'), self)
+        help_button_skip_same_lang = create_help_button(
+            self,
+            _("当消息本身已是目标语言时跳过翻译，直接显示原文"),
+            self.skip_same_lang_check
+        )
+
+        skip_same_lang_layout.addWidget(self.skip_same_lang_check)
+        skip_same_lang_layout.addWidget(help_button_skip_same_lang)
+        skip_same_lang_layout.addStretch()
+
+        if self.config and hasattr(self.config, 'message_capture'):
+            self.skip_same_lang_check.setChecked(
+                getattr(self.config.message_capture, 'skip_same_language', True)
+            )
+        else:
+            self.skip_same_lang_check.setChecked(True)
+
+        # 过滤乱码与非语言内容
+        filter_non_ling_layout = QHBoxLayout()
+        filter_non_ling_layout.setSpacing(5)
+
+        self.filter_non_linguistic_check = CheckBox(_('过滤乱码与非语言内容'), self)
+        help_button_filter_non_ling = create_help_button(
+            self,
+            _("丢弃键盘乱敲等乱码消息；纯链接与颜文字将跳过翻译且不进行语音朗读，纯坐标与数字跳过翻译但正常朗读"),
+            self.filter_non_linguistic_check
+        )
+
+        filter_non_ling_layout.addWidget(self.filter_non_linguistic_check)
+        filter_non_ling_layout.addWidget(help_button_filter_non_ling)
+        filter_non_ling_layout.addStretch()
+
+        if self.config and hasattr(self.config, 'message_capture'):
+            self.filter_non_linguistic_check.setChecked(
+                getattr(self.config.message_capture, 'filter_non_linguistic', True)
+            )
+        else:
+            self.filter_non_linguistic_check.setChecked(True)
+
         self.grid_layout.addWidget(log_encoding_label, 3, 0)
         self.grid_layout.addLayout(encoding_container, 3, 1)
         self.grid_layout.addWidget(monitor_mode_label, 4, 0)
         self.grid_layout.addLayout(mode_layout, 4, 1)
         self.grid_layout.addLayout(filter_layout, 5, 0, 1, 2)
         self.grid_layout.addLayout(garbled_layout, 6, 0, 1, 2)
+        self.grid_layout.addLayout(skip_same_lang_layout, 7, 0, 1, 2)
+        self.grid_layout.addLayout(filter_non_ling_layout, 8, 0, 1, 2)
 
         self.main_layout.addLayout(self.grid_layout)
         self.main_layout.addStretch()
@@ -442,14 +489,14 @@ class MessageCaptureInterface(QFrame):
         self.src_lang_edit = LineEdit(self)
         self.src_lang_edit.setPlaceholderText(_("请输入源语言（格式不限，AI可智能识别；留空则自动检测）"))
         self.src_lang_edit.setClearButtonEnabled(True)
-        src_completer = QCompleter([], self.src_lang_edit)
+        src_completer = QCompleter(list(LLM_LANGUAGE_SUGGESTIONS), self.src_lang_edit)
         src_completer.setCaseSensitivity(Qt.CaseSensitivity.CaseInsensitive)
         self.src_lang_edit.setCompleter(src_completer)
 
         self.tgt_lang_edit = LineEdit(self)
         self.tgt_lang_edit.setPlaceholderText(_("请输入目标语言（格式不限，AI可智能识别）"))
         self.tgt_lang_edit.setClearButtonEnabled(True)
-        tgt_completer = QCompleter([], self.tgt_lang_edit)
+        tgt_completer = QCompleter(list(LLM_LANGUAGE_SUGGESTIONS), self.tgt_lang_edit)
         tgt_completer.setCaseSensitivity(Qt.CaseSensitivity.CaseInsensitive)
         self.tgt_lang_edit.setCompleter(tgt_completer)
 
@@ -1940,14 +1987,14 @@ class MessageSendInterface(QFrame):
         self.src_lang_edit = LineEdit(self)
         self.src_lang_edit.setPlaceholderText(_("请输入源语言（格式不限，AI可智能识别；留空则自动检测）"))
         self.src_lang_edit.setClearButtonEnabled(True)
-        src_completer = QCompleter([], self.src_lang_edit)
+        src_completer = QCompleter(list(LLM_LANGUAGE_SUGGESTIONS), self.src_lang_edit)
         src_completer.setCaseSensitivity(Qt.CaseSensitivity.CaseInsensitive)
         self.src_lang_edit.setCompleter(src_completer)
 
         self.tgt_lang_edit = LineEdit(self)
         self.tgt_lang_edit.setPlaceholderText(_("请输入目标语言（格式不限，AI可智能识别）"))
         self.tgt_lang_edit.setClearButtonEnabled(True)
-        tgt_completer = QCompleter([], self.tgt_lang_edit)
+        tgt_completer = QCompleter(list(LLM_LANGUAGE_SUGGESTIONS), self.tgt_lang_edit)
         tgt_completer.setCaseSensitivity(Qt.CaseSensitivity.CaseInsensitive)
         self.tgt_lang_edit.setCompleter(tgt_completer)
 
@@ -3709,6 +3756,8 @@ class StartInterface(QFrame):
         )
         cfg.message_capture.filter_server_messages = msg_capture.translate_non_player_check.isChecked()
         cfg.message_capture.replace_garbled_chars = msg_capture.replace_garbled_check.isChecked()
+        cfg.message_capture.skip_same_language = msg_capture.skip_same_lang_check.isChecked()
+        cfg.message_capture.filter_non_linguistic = msg_capture.filter_non_linguistic_check.isChecked()
 
         if msg_capture.current_service_type == ServiceType.LLM:
             cfg.message_capture.source_language = msg_capture.src_lang_edit.text().strip()

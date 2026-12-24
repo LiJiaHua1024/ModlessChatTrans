@@ -22,6 +22,7 @@ from dataclasses import dataclass
 from modless_chat_trans.translator import MessageType
 from modless_chat_trans.logger import logger
 from modless_chat_trans.glossary_patterns import VARIABLE_PATTERN
+from modless_chat_trans.language_detector import inspect_message_for_skip
 
 # 预编译的正则表达式常量
 _RE_FORMAT_CODE = re.compile(r'§.')
@@ -38,6 +39,8 @@ _compiled_glossary_patterns = {}
 glossary_compiled = False
 _glossary_lock = threading.Lock()
 replace_garbled_character = False
+skip_same_language = True
+filter_non_linguistic = True
 user_blacklist = []
 user_blacklist_set = set()  # 预构建的用户黑名单集合（用于O(1)查找）
 message_blacklist = []
@@ -50,9 +53,11 @@ def init_processor(message_capture_config, _glossary):
     :param message_capture_config: config.MessageCaptureConfig
     :param _glossary: 自定义术语表
     """
-    global filter_server_messages, replace_garbled_character, glossary
+    global filter_server_messages, replace_garbled_character, skip_same_language, filter_non_linguistic, glossary
     filter_server_messages = message_capture_config.filter_server_messages
     replace_garbled_character = message_capture_config.replace_garbled_chars
+    skip_same_language = getattr(message_capture_config, "skip_same_language", True)
+    filter_non_linguistic = getattr(message_capture_config, "filter_non_linguistic", True)
     glossary = _glossary
 
 
@@ -353,12 +358,34 @@ def translate_prepared(
     info: dict = {}
     cache_key = (original, target_language)
 
-    # 术语表匹配
+    # 术语表匹配（优先级最高）
     if matched := match_and_translate(original):
         logger.debug(f"Using custom glossary: {original} -> {matched}")
         translated = matched
         info["glossary_match"] = True
-    elif not rage_mode and cache_key in cache:
+        return name or "", translated, info
+
+    # 捕获消息的本地前置过滤：跳过同语种翻译 / 过滤乱码与非语言内容（不影响发送与红温模式）
+    if msg_type != MessageType.SEND and not rage_mode and (skip_same_language or filter_non_linguistic):
+        decision = inspect_message_for_skip(
+            original,
+            target_language,
+            skip_same_language=skip_same_language,
+            filter_non_linguistic=filter_non_linguistic,
+        )
+        if decision.action == "discard":
+            info["discarded"] = True
+            info["filter_reason"] = decision.reason
+            info["skip_tts"] = True
+            return "", "", info
+        if decision.action == "passthrough":
+            info["skipped_translation"] = True
+            info["filter_reason"] = decision.reason
+            if decision.skip_tts:
+                info["skip_tts"] = True
+            return name or "", original, info
+
+    if not rage_mode and cache_key in cache:
         logger.debug(f"Translation cache hit: {original}")
         translated = cache[cache_key]
         info["cache_hit"] = True

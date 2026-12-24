@@ -212,11 +212,15 @@ class OrderedProcessor:
             fill_slot(slot_id, name, translated or "翻译失败", info, duration=duration)
             return
 
+        if info.get("discarded"):
+            fill_slot(slot_id, "", "", info, duration=duration)
+            return
+
         display_name = name or (_("未知") if prepared.message_type == MessageType.PLAYER else "")
         fill_slot(slot_id, display_name, translated or "", info, duration=duration, original=prepared.original)
 
-        # TTS
-        if self._tts_engine and self._tts_engine.enabled and translated:
+        # TTS（纯 URL / 颜文字等标记 skip_tts 时不朗读；纯坐标与同语种正常朗读）
+        if self._tts_engine and self._tts_engine.enabled and translated and not info.get("skip_tts"):
             self._tts_engine.enqueue(
                 prepared.core_name, translated,
                 self._target_language,

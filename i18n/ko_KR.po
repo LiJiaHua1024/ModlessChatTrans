@@ -10,14 +10,13 @@ msgstr ""
 "POT-Creation-Date: 2025-08-14 17:16+0800\n"
 "PO-Revision-Date: 2026-02-12 16:33+0800\n"
 "Last-Translator: GPT-5 <noreply@example.com>\n"
-"Language-Team: Korean\n"
 "Language: ko_KR\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: Korean\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"Generated-By: Babel 2.17.0\n"
-"X-Generator: Poedit 3.8\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
 
 #: templates/index.html:8
 msgid "消息翻译结果"
@@ -41,8 +40,7 @@ msgstr "번역 보기"
 
 #: main.py:100
 msgid "要发送的消息翻译完成，翻译结果已复制到剪切板"
-msgstr ""
-"보낼 메시지의 번역이 완료되었습니다. 결과가 클립보드에 복사되었습니다."
+msgstr "보낼 메시지의 번역이 완료되었습니다. 결과가 클립보드에 복사되었습니다."
 
 #: modless_chat_trans/interface.py:126 modless_chat_trans/interface.py:2374
 msgid "下载失败"
@@ -74,9 +72,7 @@ msgstr "로그 인코딩:"
 
 #: modless_chat_trans/interface.py:200
 msgid "建议选择自动检测（auto），如果无效可以尝试手动指定GBK等编码"
-msgstr ""
-"자동 감지(auto)를 권장합니다. 작동하지 않으면 GBK 등의 인코딩을 수동으로 "
-"지정해 보세요."
+msgstr "자동 감지(auto)를 권장합니다. 작동하지 않으면 GBK 등의 인코딩을 수동으로 지정해 보세요."
 
 #: modless_chat_trans/interface.py:210
 msgid "监控模式："
@@ -84,9 +80,7 @@ msgstr "모니터링 모드:"
 
 #: modless_chat_trans/interface.py:211
 msgid "建议优先尝试高效模式，若无法正常获取消息，再切换至兼容模式"
-msgstr ""
-"먼저 고효율 모드를 사용해 보세요. 메시지를 정상적으로 가져오지 못하면 호"
-"환 모드로 전환하세요."
+msgstr "먼저 고효율 모드를 사용해 보세요. 메시지를 정상적으로 가져오지 못하면 호환 모드로 전환하세요."
 
 #: modless_chat_trans/interface.py:212
 msgid "高效模式"
@@ -117,12 +111,8 @@ msgid "替换乱码字符"
 msgstr "깨진 문자 대체"
 
 #: modless_chat_trans/interface.py:244
-msgid ""
-"将乱码字符（\\ufffd\\ufffd）替换为用于Minecraft格式化代码的分节符§"
-"（\\u00A7）"
-msgstr ""
-"깨진 문자(\\ufffd\\ufffd)를 Minecraft 서식 코드에 사용되는 섹션 기호 "
-"§(\\u00A7)로 바꿉니다"
+msgid "将乱码字符（\\ufffd\\ufffd）替换为用于Minecraft格式化代码的分节符§（\\u00A7）"
+msgstr "깨진 문자(\\ufffd\\ufffd)를 Minecraft 서식 코드에 사용되는 섹션 기호 §(\\u00A7)로 바꿉니다"
 
 #: modless_chat_trans/interface.py:263 modless_chat_trans/interface.py:991
 msgid "请输入源语言（格式不限，AI可智能识别；留空则自动检测）"
@@ -299,6 +289,7 @@ msgid "确认覆盖"
 msgstr "덮어쓰기 확인"
 
 #: modless_chat_trans/interface.py:1290
+#, python-brace-format
 msgid "源术语 \"{}\" 已存在，是否覆盖？"
 msgstr "원본 용어 “{}”가 이미 존재합니다. 덮어쓰시겠습니까?"
 
@@ -311,6 +302,7 @@ msgid "添加"
 msgstr "추가"
 
 #: modless_chat_trans/interface.py:1308
+#, python-brace-format
 msgid "术语{}成功"
 msgstr "용어 {} 성공"
 
@@ -320,6 +312,7 @@ msgid "删除成功"
 msgstr "삭제 성공"
 
 #: modless_chat_trans/interface.py:1339
+#, python-brace-format
 msgid "术语 \"{}\" 已删除"
 msgstr "용어 “{}”가 삭제되었습니다"
 
@@ -345,6 +338,7 @@ msgid "清空成功"
 msgstr "비우기 완료"
 
 #: modless_chat_trans/interface.py:1386
+#, python-brace-format
 msgid "已清空 {} 个术语"
 msgstr "{}개의 용어를 비웠습니다"
 
@@ -379,9 +373,7 @@ msgstr "웹 액세스 링크"
 
 #: modless_chat_trans/interface.py:1565
 msgid "请通过以下任一链接打开网页界面，查看翻译并即时发送消息"
-msgstr ""
-"아래 링크 중 하나로 웹 인터페이스를 열어 번역을 확인하고 즉시 메시지를 보"
-"내세요"
+msgstr "아래 링크 중 하나로 웹 인터페이스를 열어 번역을 확인하고 즉시 메시지를 보내세요"
 
 #: modless_chat_trans/interface.py:1619
 msgid "已启动"
@@ -464,6 +456,7 @@ msgid "发现新版本"
 msgstr "새 버전 발견"
 
 #: modless_chat_trans/interface.py:2031
+#, python-brace-format
 msgid "创建更新对话框时出错: {}"
 msgstr "업데이트 대화 상자 생성 중 오류: {}"
 
@@ -530,6 +523,7 @@ msgid "取消"
 msgstr "취소"
 
 #: modless_chat_trans/interface.py:2225
+#, python-brace-format
 msgid "正在下载版本 {}..."
 msgstr "버전 {} 다운로드 중..."
 
@@ -558,6 +552,7 @@ msgid "检测中..."
 msgstr "감지 중..."
 
 #: modless_chat_trans/interface.py:2289
+#, python-brace-format
 msgid "{} 线程下载"
 msgstr "{} 스레드 다운로드"
 
@@ -566,22 +561,27 @@ msgid "单线程下载"
 msgstr "단일 스레드 다운로드"
 
 #: modless_chat_trans/interface.py:2340
+#, python-brace-format
 msgid "{} 秒"
 msgstr "{}초"
 
 #: modless_chat_trans/interface.py:2345
+#, python-brace-format
 msgid "{} 分 {} 秒"
 msgstr "{}분 {}초"
 
 #: modless_chat_trans/interface.py:2347
+#, python-brace-format
 msgid "{} 分钟"
 msgstr "{}분"
 
 #: modless_chat_trans/interface.py:2352
+#, python-brace-format
 msgid "{} 小时 {} 分"
 msgstr "{}시간 {}분"
 
 #: modless_chat_trans/interface.py:2354
+#, python-brace-format
 msgid "{} 小时"
 msgstr "{}시간"
 
@@ -666,6 +666,7 @@ msgid "设置已保存"
 msgstr "설정이 저장되었습니다"
 
 #: modless_chat_trans/interface.py:2585
+#, python-brace-format
 msgid "界面语言已设置为 {}，重启后生效。"
 msgstr "인터페이스 언어가 {}(으)로 설정되었습니다. 재시작 후 적용됩니다."
 
@@ -678,6 +679,7 @@ msgid "检查更新失败"
 msgstr "업데이트 확인 실패"
 
 #: modless_chat_trans/interface.py:2656
+#, python-brace-format
 msgid "错误: {}"
 msgstr "오류: {}"
 
@@ -686,6 +688,7 @@ msgid "未知版本"
 msgstr "알 수 없는 버전"
 
 #: modless_chat_trans/interface.py:2686
+#, python-brace-format
 msgid ""
 "最新版本: {}\n"
 "当前版本: v{}\n"
@@ -702,6 +705,7 @@ msgid "您是最新的"
 msgstr "이미 최신 버전입니다"
 
 #: modless_chat_trans/interface.py:2700
+#, python-brace-format
 msgid "当前版本 v{} 已是最新版本"
 msgstr "현재 버전 v{}은(는) 최신입니다"
 
@@ -710,6 +714,7 @@ msgid "下载完成"
 msgstr "다운로드 완료"
 
 #: modless_chat_trans/interface.py:2760
+#, python-brace-format
 msgid ""
 "更新文件已下载到:\n"
 "{}\n"
@@ -754,6 +759,7 @@ msgid "语言加载错误"
 msgstr "언어 로딩 오류"
 
 #: modless_chat_trans/interface.py:3098
+#, python-brace-format
 msgid "获取支持语言失败 ({service_id}): {error_msg}"
 msgstr "지원되는 언어를 가져오지 못했습니다({service_id}): {error_msg}"
 
@@ -775,8 +781,7 @@ msgstr "번역 실패: 네트워크 문제 또는 HTTP 오류가 발생했습니
 
 #: modless_chat_trans/message_processor.py:261
 msgid "翻译失败：服务器响应无效，请检查网络连接。"
-msgstr ""
-"번역 실패: 서버 응답이 올바르지 않습니다. 네트워크 연결을 확인하세요."
+msgstr "번역 실패: 서버 응답이 올바르지 않습니다. 네트워크 연결을 확인하세요."
 
 #: modless_chat_trans/message_processor.py:264
 msgid "翻译失败，错误："
@@ -840,8 +845,7 @@ msgid ""
 "如果选择\"使用正则表达式\"，则按正则表达式匹配；\n"
 "否则按关键词匹配（消息包含任意关键词即命中）。"
 msgstr ""
-"메시지 내용 블랙리스트는 특정 내용을 포함한 메시지를 필터링하는 데 사용됩"
-"니다.\n"
+"메시지 내용 블랙리스트는 특정 내용을 포함한 메시지를 필터링하는 데 사용됩니다.\n"
 "\"정규 표현식 사용\"을 선택하면 정규 표현식으로 매칭합니다；\n"
 "그 외에는 키워드로 매칭합니다(메시지에 키워드가 하나라도 포함되면 적중)."
 
@@ -914,8 +918,7 @@ msgstr "사용자 블랙리스트가 비어 있어 비울 필요가 없습니다
 
 #: modless_chat_trans/interface.py:2010
 msgid "确定要清空所有用户黑名单吗？此操作不可恢复。"
-msgstr ""
-"모든 사용자 블랙리스트를 비우시겠습니까? 이 작업은 되돌릴 수 없습니다."
+msgstr "모든 사용자 블랙리스트를 비우시겠습니까? 이 작업은 되돌릴 수 없습니다."
 
 #: modless_chat_trans/interface.py:2021
 #, python-brace-format
@@ -955,9 +958,7 @@ msgstr "메시지 블랙리스트가 비어 있어 비울 필요가 없습니다
 
 #: modless_chat_trans/interface.py:2147
 msgid "确定要清空所有消息黑名单规则吗？此操作不可恢复。"
-msgstr ""
-"모든 메시지 블랙리스트 규칙을 비우시겠습니까? 이 작업은 되돌릴 수 없습니"
-"다."
+msgstr "모든 메시지 블랙리스트 규칙을 비우시겠습니까? 이 작업은 되돌릴 수 없습니다."
 
 #: modless_chat_trans/interface.py:2158
 #, python-brace-format
@@ -1288,7 +1289,10 @@ msgid ""
 "扫描翻译缓存中的热门译文并预合成音频，避免重复合成以减少加载时间。\n"
 "朗读时自动使用已预合成的音频，未命中则正常合成。\n"
 "开启\"朗读玩家名\"时不可用。"
-msgstr "번역 캐시에서 인기 있는 번역을 스캔하고 오디오를 사전 합성하여 중복 합성을 피하고 로드 시간을 줄입니다。\n읽을 때 사전 합성된 오디오를 자동으로 사용하며, 없으면 정상적으로 합성합니다。\n\"플레이어 이름 읽기\"를 활성화하면 사용할 수 없습니다。"
+msgstr ""
+"번역 캐시에서 인기 있는 번역을 스캔하고 오디오를 사전 합성하여 중복 합성을 피하고 로드 시간을 줄입니다。\n"
+"읽을 때 사전 합성된 오디오를 자동으로 사용하며, 없으면 정상적으로 합성합니다。\n"
+"\"플레이어 이름 읽기\"를 활성화하면 사용할 수 없습니다。"
 
 #: modless_chat_trans/interface.py:1470 modless_chat_trans/interface.py:1719
 msgid "手动预合成热门音频，朗读时自动命中"
@@ -1536,4 +1540,22 @@ msgstr "번역이 완료되었으나 클립보드 복사에 실패했습니다. 
 #, python-brace-format
 msgid "端口 {port} 已被其他程序占用，网页服务启动失败"
 msgstr "포트 {port}이(가) 이미 다른 프로그램에서 사용 중이므로 웹 서비스 시작에 실패했습니다"
+
+#: modless_chat_trans/interface.py:434
+msgid "跳过同语种消息翻译"
+msgstr "동일 언어 메시지 번역 건너뛰기"
+
+#: modless_chat_trans/interface.py:437
+msgid "当消息本身已是目标语言时跳过翻译，直接显示原文"
+msgstr "메시지가 이미 대상 언어인 경우 번역을 건너뛰고 원문을 그대로 표시합니다"
+
+#: modless_chat_trans/interface.py:456
+msgid "过滤乱码与非语言内容"
+msgstr "깨진 문자열 및 비언어 콘텐츠 필터링"
+
+#: modless_chat_trans/interface.py:459
+msgid "丢弃键盘乱敲等乱码消息；纯链接与颜文字将跳过翻译且不进行语音朗读，纯坐标与数字跳过翻译但正常朗读"
+msgstr ""
+"키보드 난타 등 의미 없는 메시지는 버립니다. 순수 링크와 이모티콘은 번역과 음성 읽기를 건너뛰며, 순수 좌표와 숫자는 번역만 "
+"건너뛰고 정상적으로 읽어 줍니다"
 

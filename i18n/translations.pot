@@ -29,663 +29,662 @@ msgstr ""
 msgid "输入消息..."
 msgstr ""
 
-#: main.py:219 main.py:223
+#: main.py:218 main.py:222
 msgid "要发送的消息翻译完成，翻译结果已复制到剪切板"
 msgstr ""
 
-#: modless_chat_trans/interface.py:238 modless_chat_trans/interface.py:4501
+#: modless_chat_trans/interface.py:239 modless_chat_trans/interface.py:4490
 msgid "下载失败"
 msgstr ""
 
-#: modless_chat_trans/interface.py:302
+#: modless_chat_trans/interface.py:303
 msgid "消息捕获设置"
 msgstr ""
 
-#: modless_chat_trans/interface.py:313
+#: modless_chat_trans/interface.py:314
 msgid "Minecraft 日志位置："
 msgstr ""
 
-#: modless_chat_trans/interface.py:315
+#: modless_chat_trans/interface.py:316
 msgid "请选择Minecraft日志文件夹路径"
 msgstr ""
 
-#: modless_chat_trans/interface.py:326 modless_chat_trans/interface.py:1926
+#: modless_chat_trans/interface.py:327 modless_chat_trans/interface.py:1973
 msgid "源语言："
 msgstr ""
 
-#: modless_chat_trans/interface.py:327 modless_chat_trans/interface.py:1927
+#: modless_chat_trans/interface.py:328 modless_chat_trans/interface.py:1974
 msgid "目标语言："
 msgstr ""
 
-#: modless_chat_trans/interface.py:335
+#: modless_chat_trans/interface.py:336
 msgid "日志编码："
 msgstr ""
 
-#: modless_chat_trans/interface.py:351
+#: modless_chat_trans/interface.py:352
 msgid "建议选择自动检测（auto），如果无效可以尝试手动指定GBK等编码"
 msgstr ""
 
-#: modless_chat_trans/interface.py:359
+#: modless_chat_trans/interface.py:360
 msgid "监控模式："
 msgstr ""
 
-#: modless_chat_trans/interface.py:386
+#: modless_chat_trans/interface.py:387
 msgid "建议优先尝试高效模式，若无法正常获取消息，再切换至兼容模式"
 msgstr ""
 
-#: modless_chat_trans/interface.py:361
+#: modless_chat_trans/interface.py:362
 msgid "高效模式"
 msgstr ""
 
-#: modless_chat_trans/interface.py:362
+#: modless_chat_trans/interface.py:363
 msgid "低版本 Minecraft 推荐使用"
 msgstr ""
 
-#: modless_chat_trans/interface.py:363
+#: modless_chat_trans/interface.py:364
 msgid "兼容模式"
 msgstr ""
 
-#: modless_chat_trans/interface.py:364
+#: modless_chat_trans/interface.py:365
 msgid "高版本 Minecraft 使用"
 msgstr ""
 
-#: modless_chat_trans/interface.py:395
+#: modless_chat_trans/interface.py:396
 msgid "过滤服务器消息"
 msgstr ""
 
-#: modless_chat_trans/interface.py:398
+#: modless_chat_trans/interface.py:399
 msgid "不翻译不带玩家名称的服务器消息（系统消息）"
 msgstr ""
 
-#: modless_chat_trans/interface.py:414
+#: modless_chat_trans/interface.py:415
 msgid "替换乱码字符"
 msgstr ""
 
-#: modless_chat_trans/interface.py:417
+#: modless_chat_trans/interface.py:418
 msgid "将乱码字符（\\ufffd\\ufffd）替换为用于Minecraft格式化代码的分节符§（\\u00A7）"
 msgstr ""
 
-#: modless_chat_trans/interface.py:443 modless_chat_trans/interface.py:1941
+#: modless_chat_trans/interface.py:490 modless_chat_trans/interface.py:1988
 msgid "请输入源语言（格式不限，AI可智能识别；留空则自动检测）"
 msgstr ""
 
-#: modless_chat_trans/interface.py:450 modless_chat_trans/interface.py:1948
+#: modless_chat_trans/interface.py:497 modless_chat_trans/interface.py:1995
 msgid "请输入目标语言（格式不限，AI可智能识别）"
 msgstr ""
 
-#: modless_chat_trans/interface.py:464 modless_chat_trans/interface.py:1962
+#: modless_chat_trans/interface.py:511 modless_chat_trans/interface.py:2009
 msgid "请选择源语言"
 msgstr ""
 
-#: modless_chat_trans/interface.py:468 modless_chat_trans/interface.py:1966
+#: modless_chat_trans/interface.py:515 modless_chat_trans/interface.py:2013
 msgid "请选择目标语言"
 msgstr ""
 
-#: modless_chat_trans/interface.py:538
+#: modless_chat_trans/interface.py:585
 msgid "翻译服务设置"
 msgstr ""
 
-#: modless_chat_trans/interface.py:579
+#: modless_chat_trans/interface.py:626
 msgid "玩家消息翻译服务"
 msgstr ""
 
-#: modless_chat_trans/interface.py:599
+#: modless_chat_trans/interface.py:646
 msgid "独立设置消息发送翻译服务"
 msgstr ""
 
-#: modless_chat_trans/interface.py:628
+#: modless_chat_trans/interface.py:675
 msgid "消息发送翻译服务"
 msgstr ""
 
-#: modless_chat_trans/interface.py:660
+#: modless_chat_trans/interface.py:707
 msgid "                AI翻译                "
 msgstr ""
 
-#: modless_chat_trans/interface.py:665
+#: modless_chat_trans/interface.py:712
 msgid "                传统翻译                "
 msgstr ""
 
-#: modless_chat_trans/interface.py:749 modless_chat_trans/interface.py:995
+#: modless_chat_trans/interface.py:796 modless_chat_trans/interface.py:1042
 msgid "选择服务："
 msgstr ""
 
-#: modless_chat_trans/interface.py:752 modless_chat_trans/interface.py:1005
+#: modless_chat_trans/interface.py:799 modless_chat_trans/interface.py:1052
 msgid "请选择翻译服务"
 msgstr ""
 
-#: modless_chat_trans/interface.py:765 modless_chat_trans/interface.py:1036
-#: modless_chat_trans/interface.py:3241
+#: modless_chat_trans/interface.py:812 modless_chat_trans/interface.py:1083
+#: modless_chat_trans/interface.py:3233
 msgid "API Key："
 msgstr ""
 
-#: modless_chat_trans/interface.py:767
+#: modless_chat_trans/interface.py:814
 msgid "请输入您的API Key"
 msgstr ""
 
-#: modless_chat_trans/interface.py:777
+#: modless_chat_trans/interface.py:824
 msgid "API地址："
 msgstr ""
 
-#: modless_chat_trans/interface.py:779 modless_chat_trans/interface.py:780
+#: modless_chat_trans/interface.py:826 modless_chat_trans/interface.py:827
 msgid "默认端点"
 msgstr ""
 
-#: modless_chat_trans/interface.py:791
+#: modless_chat_trans/interface.py:838
 msgid "模型代号："
 msgstr ""
 
-#: modless_chat_trans/interface.py:793
+#: modless_chat_trans/interface.py:840
 msgid "请输入模型代号，如：gpt-3.5-turbo"
 msgstr ""
 
-#: modless_chat_trans/interface.py:804
+#: modless_chat_trans/interface.py:851
 msgid "深度翻译模式："
 msgstr ""
 
-#: modless_chat_trans/interface.py:815
+#: modless_chat_trans/interface.py:862
 msgid ""
 "启用显式思维链（Chain of Thought）翻译策略\n"
 "优点：提供更高质量的翻译\n"
 "缺点：一定程度增加token消耗，响应延迟提高"
 msgstr ""
 
-#: modless_chat_trans/interface.py:810 modless_chat_trans/interface.py:1336
-#: modless_chat_trans/interface.py:1403 modless_chat_trans/interface.py:2103
-#: modless_chat_trans/interface.py:4504
+#: modless_chat_trans/interface.py:857 modless_chat_trans/interface.py:1383
+#: modless_chat_trans/interface.py:1450 modless_chat_trans/interface.py:4493
 msgid "关闭"
 msgstr ""
 
-#: modless_chat_trans/interface.py:811 modless_chat_trans/interface.py:1337
-#: modless_chat_trans/interface.py:1404
+#: modless_chat_trans/interface.py:858 modless_chat_trans/interface.py:1384
+#: modless_chat_trans/interface.py:1451
 msgid "开启"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1038 modless_chat_trans/interface.py:1039
+#: modless_chat_trans/interface.py:1085 modless_chat_trans/interface.py:1086
 msgid "不使用"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1267 modless_chat_trans/interface.py:5239
+#: modless_chat_trans/interface.py:1314 modless_chat_trans/interface.py:5228
 msgid "翻译结果显示"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1281
+#: modless_chat_trans/interface.py:1328
 msgid "网页端口："
 msgstr ""
 
-#: modless_chat_trans/interface.py:1895
+#: modless_chat_trans/interface.py:1942
 msgid "消息发送设置"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1908
+#: modless_chat_trans/interface.py:1955
 msgid "监控剪切板"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1911
+#: modless_chat_trans/interface.py:1958
 msgid "从剪切板获取要发送的消息"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2195
+#: modless_chat_trans/interface.py:2187
 msgid "术语表管理"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2206
+#: modless_chat_trans/interface.py:2198
 msgid "源术语："
 msgstr ""
 
-#: modless_chat_trans/interface.py:2208
+#: modless_chat_trans/interface.py:2200
 msgid "请输入源术语"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2215
+#: modless_chat_trans/interface.py:2207
 msgid "目标术语："
 msgstr ""
 
-#: modless_chat_trans/interface.py:2217
+#: modless_chat_trans/interface.py:2209
 msgid "请输入目标术语"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2224
+#: modless_chat_trans/interface.py:2216
 msgid "添加/更新术语"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2229 modless_chat_trans/interface.py:2650
-#: modless_chat_trans/interface.py:2735
+#: modless_chat_trans/interface.py:2221 modless_chat_trans/interface.py:2642
+#: modless_chat_trans/interface.py:2727
 msgid "清空输入"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2242
+#: modless_chat_trans/interface.py:2234
 msgid "源术语"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2242
+#: modless_chat_trans/interface.py:2234
 msgid "目标术语"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2256
+#: modless_chat_trans/interface.py:2248
 msgid "删除选中术语"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2260
+#: modless_chat_trans/interface.py:2252
 msgid "清空术语"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2386
+#: modless_chat_trans/interface.py:2378
 msgid "输入错误"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2387
+#: modless_chat_trans/interface.py:2379
 msgid "源术语不能为空"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2406
+#: modless_chat_trans/interface.py:2398
 msgid "确认覆盖"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2407
+#: modless_chat_trans/interface.py:2399
 #, python-brace-format
 msgid "源术语 \"{}\" 已存在，是否覆盖？"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2420
+#: modless_chat_trans/interface.py:2412
 msgid "更新"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2420
+#: modless_chat_trans/interface.py:2412
 msgid "添加"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2425
+#: modless_chat_trans/interface.py:2417
 #, python-brace-format
 msgid "术语{}成功"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2455 modless_chat_trans/interface.py:2938
-#: modless_chat_trans/interface.py:3075
+#: modless_chat_trans/interface.py:2447 modless_chat_trans/interface.py:2930
+#: modless_chat_trans/interface.py:3067
 msgid "删除成功"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2456
+#: modless_chat_trans/interface.py:2448
 #, python-brace-format
 msgid "术语 \"{}\" 已删除"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2479 modless_chat_trans/interface.py:2881
-#: modless_chat_trans/interface.py:2919 modless_chat_trans/interface.py:2951
-#: modless_chat_trans/interface.py:2989 modless_chat_trans/interface.py:3035
-#: modless_chat_trans/interface.py:3088
+#: modless_chat_trans/interface.py:2471 modless_chat_trans/interface.py:2873
+#: modless_chat_trans/interface.py:2911 modless_chat_trans/interface.py:2943
+#: modless_chat_trans/interface.py:2981 modless_chat_trans/interface.py:3027
+#: modless_chat_trans/interface.py:3080
 msgid "提示"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2480
+#: modless_chat_trans/interface.py:2472
 msgid "术语表为空，无需清空"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2490 modless_chat_trans/interface.py:2962
-#: modless_chat_trans/interface.py:3099
+#: modless_chat_trans/interface.py:2482 modless_chat_trans/interface.py:2954
+#: modless_chat_trans/interface.py:3091
 msgid "确认清空"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2491
+#: modless_chat_trans/interface.py:2483
 msgid "确定要清空所有术语吗？此操作不可恢复。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2502 modless_chat_trans/interface.py:2973
-#: modless_chat_trans/interface.py:3110
+#: modless_chat_trans/interface.py:2494 modless_chat_trans/interface.py:2965
+#: modless_chat_trans/interface.py:3102
 msgid "清空成功"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2503
+#: modless_chat_trans/interface.py:2495
 #, python-brace-format
 msgid "已清空 {} 个术语"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3464 modless_chat_trans/interface.py:3480
-#: modless_chat_trans/interface.py:5245
+#: modless_chat_trans/interface.py:3456 modless_chat_trans/interface.py:3472
+#: modless_chat_trans/interface.py:5234
 msgid "启动"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3484
+#: modless_chat_trans/interface.py:3476
 msgid "直接启动"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3485
+#: modless_chat_trans/interface.py:3477
 msgid "保存配置并启动"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3489
+#: modless_chat_trans/interface.py:3481
 msgid "保存配置"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3515
+#: modless_chat_trans/interface.py:3507
 msgid "工作中"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3522
+#: modless_chat_trans/interface.py:3514
 msgid "已停止"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3596
+#: modless_chat_trans/interface.py:3588
 msgid "Web访问链接"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3603
+#: modless_chat_trans/interface.py:3595
 msgid "请通过以下任一链接打开网页界面，查看翻译并即时发送消息"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3658
+#: modless_chat_trans/interface.py:3650
 msgid "已启动"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3658
+#: modless_chat_trans/interface.py:3650
 msgid "已根据当前界面配置启动"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3672 modless_chat_trans/interface.py:3691
+#: modless_chat_trans/interface.py:3664 modless_chat_trans/interface.py:3683
 msgid "启动失败"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3700
+#: modless_chat_trans/interface.py:3692
 msgid "保存配置失败"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3703
+#: modless_chat_trans/interface.py:3695
 msgid "已保存"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3703
+#: modless_chat_trans/interface.py:3695
 msgid "配置已保存，但未设置启动回调"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3654
+#: modless_chat_trans/interface.py:3646
 msgid "已保存并启动"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3654
+#: modless_chat_trans/interface.py:3646
 msgid "配置已保存并启动"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3669 modless_chat_trans/interface.py:3716
+#: modless_chat_trans/interface.py:3661 modless_chat_trans/interface.py:3708
 msgid "操作失败"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3725
+#: modless_chat_trans/interface.py:3717
 msgid "保存成功"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3725
+#: modless_chat_trans/interface.py:3717
 msgid "配置已保存至文件"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3729 modless_chat_trans/interface.py:3734
+#: modless_chat_trans/interface.py:3721 modless_chat_trans/interface.py:3726
 msgid "保存失败"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3729
+#: modless_chat_trans/interface.py:3721
 msgid "写入配置文件失败"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4002
+#: modless_chat_trans/interface.py:3991
 msgid "应用信息"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4009
+#: modless_chat_trans/interface.py:3998
 msgid "版本"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4010
+#: modless_chat_trans/interface.py:3999
 msgid "作者"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4011
+#: modless_chat_trans/interface.py:4000
 msgid "邮箱"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4053
+#: modless_chat_trans/interface.py:4042
 msgid "相关链接"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4092
+#: modless_chat_trans/interface.py:4081
 msgid "许可证"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4127 modless_chat_trans/interface.py:4911
+#: modless_chat_trans/interface.py:4116 modless_chat_trans/interface.py:4900
 msgid "发现新版本"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4153
+#: modless_chat_trans/interface.py:4142
 #, python-brace-format
 msgid "创建更新对话框时出错: {}"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4156
+#: modless_chat_trans/interface.py:4145
 msgid "下载更新"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4157
+#: modless_chat_trans/interface.py:4146
 msgid "暂不更新"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4171
+#: modless_chat_trans/interface.py:4160
 msgid "版本信息"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4180 modless_chat_trans/interface.py:4701
+#: modless_chat_trans/interface.py:4169 modless_chat_trans/interface.py:4690
 msgid "当前版本："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4185
+#: modless_chat_trans/interface.py:4174
 msgid "最新版本："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4186 modless_chat_trans/interface.py:4192
-#: modless_chat_trans/interface.py:4193 modless_chat_trans/interface.py:4205
-#: modless_chat_trans/interface.py:4352 modless_chat_trans/interface.py:4703
-#: modless_chat_trans/log_monitor.py:215
+#: modless_chat_trans/interface.py:4175 modless_chat_trans/interface.py:4181
+#: modless_chat_trans/interface.py:4182 modless_chat_trans/interface.py:4194
+#: modless_chat_trans/interface.py:4341 modless_chat_trans/interface.py:4692
+#: modless_chat_trans/log_monitor.py:219
 msgid "未知"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4191
+#: modless_chat_trans/interface.py:4180
 msgid "发布时间："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4203
+#: modless_chat_trans/interface.py:4192
 msgid "发布者："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4220
+#: modless_chat_trans/interface.py:4209
 msgid "版本类型："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4221
+#: modless_chat_trans/interface.py:4210
 msgid "预发布版本"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4239
+#: modless_chat_trans/interface.py:4228
 msgid "更新说明"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4249
+#: modless_chat_trans/interface.py:4238
 msgid "暂无更新说明"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4322
+#: modless_chat_trans/interface.py:4311
 msgid "在 GitHub 上查看完整说明"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4340
+#: modless_chat_trans/interface.py:4329
 msgid "正在下载更新"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4347
+#: modless_chat_trans/interface.py:4336
 msgid "取消"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4352
+#: modless_chat_trans/interface.py:4341
 #, python-brace-format
 msgid "正在下载版本 {}..."
 msgstr ""
 
-#: modless_chat_trans/interface.py:4377
+#: modless_chat_trans/interface.py:4366
 msgid "下载进度："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4383
+#: modless_chat_trans/interface.py:4372
 msgid "下载速度："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4389
+#: modless_chat_trans/interface.py:4378
 msgid "剩余时间："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4390 modless_chat_trans/interface.py:4487
+#: modless_chat_trans/interface.py:4379 modless_chat_trans/interface.py:4476
 msgid "计算中..."
 msgstr ""
 
-#: modless_chat_trans/interface.py:4395
+#: modless_chat_trans/interface.py:4384
 msgid "下载方式："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4396
+#: modless_chat_trans/interface.py:4385
 msgid "检测中..."
 msgstr ""
 
-#: modless_chat_trans/interface.py:4416
+#: modless_chat_trans/interface.py:4405
 #, python-brace-format
 msgid "{} 线程下载"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4418
+#: modless_chat_trans/interface.py:4407
 msgid "单线程下载"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4467
+#: modless_chat_trans/interface.py:4456
 #, python-brace-format
 msgid "{} 秒"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4472
+#: modless_chat_trans/interface.py:4461
 #, python-brace-format
 msgid "{} 分 {} 秒"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4474
+#: modless_chat_trans/interface.py:4463
 #, python-brace-format
 msgid "{} 分钟"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4479
+#: modless_chat_trans/interface.py:4468
 #, python-brace-format
 msgid "{} 小时 {} 分"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4481
+#: modless_chat_trans/interface.py:4470
 #, python-brace-format
 msgid "{} 小时"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4485
+#: modless_chat_trans/interface.py:4474
 msgid "完成"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4494
+#: modless_chat_trans/interface.py:4483
 msgid "正在取消..."
 msgstr ""
 
-#: modless_chat_trans/interface.py:4502 modless_chat_trans/interface.py:4828
+#: modless_chat_trans/interface.py:4491 modless_chat_trans/interface.py:4817
 msgid "错误"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4528 modless_chat_trans/interface.py:5249
+#: modless_chat_trans/interface.py:4517 modless_chat_trans/interface.py:5238
 msgid "设置"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4562
+#: modless_chat_trans/interface.py:4551
 msgid "语言设置"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4574
+#: modless_chat_trans/interface.py:4563
 msgid "界面语言："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4595
+#: modless_chat_trans/interface.py:4584
 msgid "保存"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4600
+#: modless_chat_trans/interface.py:4589
 msgid "* 语言更改将在重启后生效"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4618
+#: modless_chat_trans/interface.py:4607
 msgid "更新设置"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4630
+#: modless_chat_trans/interface.py:4619
 msgid "自动检查："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4632
+#: modless_chat_trans/interface.py:4621
 msgid "启动时"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4633
+#: modless_chat_trans/interface.py:4622
 msgid "每天"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4634
+#: modless_chat_trans/interface.py:4623
 msgid "每周"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4635
+#: modless_chat_trans/interface.py:4624
 msgid "每月"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4636
+#: modless_chat_trans/interface.py:4625
 msgid "从不"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4654
+#: modless_chat_trans/interface.py:4643
 msgid "预发布版本："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4655
+#: modless_chat_trans/interface.py:4644
 msgid "包含预发布版本"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4665
+#: modless_chat_trans/interface.py:4654
 msgid "手动检查："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4673
+#: modless_chat_trans/interface.py:4662
 msgid "检查更新"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4810
+#: modless_chat_trans/interface.py:4799
 msgid "设置已保存"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4811
+#: modless_chat_trans/interface.py:4800
 #, python-brace-format
 msgid "界面语言已设置为 {}，重启后生效。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4829
+#: modless_chat_trans/interface.py:4818
 msgid "更新器未初始化"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4881
+#: modless_chat_trans/interface.py:4870
 msgid "检查更新失败"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4882
+#: modless_chat_trans/interface.py:4871
 #, python-brace-format
 msgid "错误: {}"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4909
+#: modless_chat_trans/interface.py:4898
 msgid "未知版本"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4912
+#: modless_chat_trans/interface.py:4901
 #, python-brace-format
 msgid ""
 "最新版本: {}\n"
@@ -694,20 +693,20 @@ msgid ""
 "是否在浏览器中查看？"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4925
+#: modless_chat_trans/interface.py:4914
 msgid "您是最新的"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4926
+#: modless_chat_trans/interface.py:4915
 #, python-brace-format
 msgid "当前版本 v{} 已是最新版本"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4989
+#: modless_chat_trans/interface.py:4978
 msgid "下载完成"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4990
+#: modless_chat_trans/interface.py:4979
 #, python-brace-format
 msgid ""
 "更新文件已下载到:\n"
@@ -716,89 +715,89 @@ msgid ""
 "请手动安装更新。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4996
+#: modless_chat_trans/interface.py:4985
 msgid "下载已取消"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4997
+#: modless_chat_trans/interface.py:4986
 msgid "更新下载已取消"
 msgstr ""
 
-#: modless_chat_trans/interface.py:5237
+#: modless_chat_trans/interface.py:5226
 msgid "消息捕获"
 msgstr ""
 
-#: modless_chat_trans/interface.py:5238
+#: modless_chat_trans/interface.py:5227
 msgid "翻译服务"
 msgstr ""
 
-#: modless_chat_trans/interface.py:5240
+#: modless_chat_trans/interface.py:5229
 msgid "发送消息"
 msgstr ""
 
-#: modless_chat_trans/interface.py:5242
+#: modless_chat_trans/interface.py:5231
 msgid "术语表"
 msgstr ""
 
-#: modless_chat_trans/interface.py:5248
+#: modless_chat_trans/interface.py:5237
 msgid "关于"
 msgstr ""
 
-#: modless_chat_trans/interface.py:5358
+#: modless_chat_trans/interface.py:5347
 msgid "语言加载错误"
 msgstr ""
 
-#: modless_chat_trans/interface.py:5359
+#: modless_chat_trans/interface.py:5348
 #, python-brace-format
 msgid "获取支持语言失败 ({service_id}): {error_msg}"
 msgstr ""
 
-#: modless_chat_trans/message_processor.py:394
+#: modless_chat_trans/message_processor.py:420
 msgid "翻译失败：请求次数过多，请稍后重试。"
 msgstr ""
 
-#: modless_chat_trans/message_processor.py:396
+#: modless_chat_trans/message_processor.py:422
 msgid "翻译失败：服务器错误，请稍后重试。"
 msgstr ""
 
-#: modless_chat_trans/message_processor.py:398
+#: modless_chat_trans/message_processor.py:424
 msgid "翻译失败：发生HTTP错误。"
 msgstr ""
 
-#: modless_chat_trans/message_processor.py:400
+#: modless_chat_trans/message_processor.py:426
 msgid "翻译失败：网络问题或发生HTTP错误。"
 msgstr ""
 
-#: modless_chat_trans/message_processor.py:386
-#: modless_chat_trans/message_processor.py:389
-#: modless_chat_trans/message_processor.py:402
+#: modless_chat_trans/message_processor.py:412
+#: modless_chat_trans/message_processor.py:415
+#: modless_chat_trans/message_processor.py:428
 msgid "翻译失败：服务器响应无效，请检查网络连接。"
 msgstr ""
 
-#: main.py:204 modless_chat_trans/message_processor.py:404
+#: main.py:203 modless_chat_trans/message_processor.py:430
 msgid "翻译失败，错误："
 msgstr ""
 
-#: modless_chat_trans/interface.py:2555
+#: modless_chat_trans/interface.py:2547
 msgid "黑名单设置"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2587
+#: modless_chat_trans/interface.py:2579
 msgid "用户黑名单"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2592
+#: modless_chat_trans/interface.py:2584
 msgid "消息内容黑名单"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2621
+#: modless_chat_trans/interface.py:2613
 msgid ""
 "用户黑名单中的玩家发送的消息将不会被翻译。\n"
 "支持批量添加，每行一个玩家名称。\n"
 "黑名单使用净化后的玩家名称进行完全匹配（区分大小写）。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2636
+#: modless_chat_trans/interface.py:2628
 msgid ""
 "请输入玩家名称，每行一个\n"
 "例如：\n"
@@ -807,314 +806,314 @@ msgid ""
 "Steve"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2646
+#: modless_chat_trans/interface.py:2638
 msgid "添加用户"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2665
+#: modless_chat_trans/interface.py:2657
 msgid "玩家名称"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2677
+#: modless_chat_trans/interface.py:2669
 msgid "删除选中用户"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2681
+#: modless_chat_trans/interface.py:2673
 msgid "清空所有用户"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2704
+#: modless_chat_trans/interface.py:2696
 msgid ""
 "消息内容黑名单用于过滤特定内容的消息。\n"
 "如果选择\"使用正则表达式\"，则按正则表达式匹配；\n"
 "否则按关键词匹配（消息包含任意关键词即命中）。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2718
+#: modless_chat_trans/interface.py:2710
 msgid "规则："
 msgstr ""
 
-#: modless_chat_trans/interface.py:2720
+#: modless_chat_trans/interface.py:2712
 msgid "请输入正则表达式或关键词"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2727
+#: modless_chat_trans/interface.py:2719
 msgid "使用正则表达式"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2731
+#: modless_chat_trans/interface.py:2723
 msgid "添加规则"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2748
+#: modless_chat_trans/interface.py:2740
 msgid "规则"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2748
+#: modless_chat_trans/interface.py:2740
 msgid "类型"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2760
+#: modless_chat_trans/interface.py:2752
 msgid "删除选中规则"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2764
+#: modless_chat_trans/interface.py:2756
 msgid "清空所有规则"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2830 modless_chat_trans/interface.py:3073
+#: modless_chat_trans/interface.py:2822 modless_chat_trans/interface.py:3065
 msgid "正则表达式"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2830 modless_chat_trans/interface.py:3073
+#: modless_chat_trans/interface.py:2822 modless_chat_trans/interface.py:3065
 msgid "关键词"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2882
+#: modless_chat_trans/interface.py:2874
 msgid "请输入玩家名称"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2909 modless_chat_trans/interface.py:3050
+#: modless_chat_trans/interface.py:2901 modless_chat_trans/interface.py:3042
 msgid "添加成功"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2910
+#: modless_chat_trans/interface.py:2902
 #, python-brace-format
 msgid "已添加 {} 个用户到黑名单"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2920
+#: modless_chat_trans/interface.py:2912
 #, python-brace-format
 msgid "{} 个用户已在黑名单中"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2939
+#: modless_chat_trans/interface.py:2931
 #, python-brace-format
 msgid "已将 \"{}\" 从黑名单移除"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2952
+#: modless_chat_trans/interface.py:2944
 msgid "用户黑名单为空，无需清空"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2963
+#: modless_chat_trans/interface.py:2955
 msgid "确定要清空所有用户黑名单吗？此操作不可恢复。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2974
+#: modless_chat_trans/interface.py:2966
 #, python-brace-format
 msgid "已清空 {} 个用户"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2990
+#: modless_chat_trans/interface.py:2982
 msgid "请输入规则"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3007
+#: modless_chat_trans/interface.py:2999
 msgid "正则表达式错误"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3008
+#: modless_chat_trans/interface.py:3000
 #, python-brace-format
 msgid "无效的正则表达式：{}"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3036
+#: modless_chat_trans/interface.py:3028
 msgid "该规则已存在"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3051
+#: modless_chat_trans/interface.py:3043
 #, python-brace-format
 msgid "已添加规则：{}"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3076
+#: modless_chat_trans/interface.py:3068
 #, python-brace-format
 msgid "已删除规则：{}（{}）"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3089
+#: modless_chat_trans/interface.py:3081
 msgid "消息黑名单为空，无需清空"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3100
+#: modless_chat_trans/interface.py:3092
 msgid "确定要清空所有消息黑名单规则吗？此操作不可恢复。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3111
+#: modless_chat_trans/interface.py:3103
 #, python-brace-format
 msgid "已清空 {} 个规则"
 msgstr ""
 
-#: modless_chat_trans/interface.py:5243
+#: modless_chat_trans/interface.py:5232
 msgid "黑名单"
 msgstr ""
 
-#: modless_chat_trans/interface.py:890
+#: modless_chat_trans/interface.py:937
 msgid "主力模型"
 msgstr ""
 
-#: modless_chat_trans/interface.py:895
+#: modless_chat_trans/interface.py:942
 msgid "备用模型"
 msgstr ""
 
-#: modless_chat_trans/interface.py:912
+#: modless_chat_trans/interface.py:959
 msgid "备用模型策略："
 msgstr ""
 
-#: modless_chat_trans/interface.py:915
+#: modless_chat_trans/interface.py:962
 msgid "直接切换（主模型失败立即使用备用）"
 msgstr ""
 
-#: modless_chat_trans/interface.py:916
+#: modless_chat_trans/interface.py:963
 msgid "重试耗尽后切换（主模型重试全部失败后使用备用）"
 msgstr ""
 
-#: modless_chat_trans/interface.py:917
+#: modless_chat_trans/interface.py:964
 msgid "首次失败竞速（主模型首次失败后并发竞速）"
 msgstr ""
 
-#: modless_chat_trans/interface.py:918
+#: modless_chat_trans/interface.py:965
 msgid "始终竞速（始终并发请求两者取最快）"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1305
+#: modless_chat_trans/interface.py:1352
 msgid "TTS 朗读设置"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1318
+#: modless_chat_trans/interface.py:1365
 #, python-brace-format
 msgid "⚠️ TTS 模块导入失败，TTS 功能已禁用。错误信息：{}"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1318 modless_chat_trans/interface.py:1599
+#: modless_chat_trans/interface.py:1365 modless_chat_trans/interface.py:1646
 msgid "unknown"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1333
+#: modless_chat_trans/interface.py:1380
 msgid "启用朗读："
 msgstr ""
 
-#: modless_chat_trans/interface.py:1355
+#: modless_chat_trans/interface.py:1402
 msgid "朗读语音："
 msgstr ""
 
-#: modless_chat_trans/interface.py:1357
+#: modless_chat_trans/interface.py:1404
 msgid "加载中..."
 msgstr ""
 
-#: modless_chat_trans/interface.py:1362
+#: modless_chat_trans/interface.py:1409
 msgid "不可用"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1373
+#: modless_chat_trans/interface.py:1420
 msgid "朗读语速："
 msgstr ""
 
-#: modless_chat_trans/interface.py:1376
+#: modless_chat_trans/interface.py:1423
 msgid "很慢"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1377
+#: modless_chat_trans/interface.py:1424
 msgid "较慢"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1378
+#: modless_chat_trans/interface.py:1425
 msgid "正常"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1379
+#: modless_chat_trans/interface.py:1426
 msgid "较快"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1380
+#: modless_chat_trans/interface.py:1427
 msgid "很快"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1400
+#: modless_chat_trans/interface.py:1447
 msgid "朗读玩家名："
 msgstr ""
 
-#: modless_chat_trans/interface.py:1420
+#: modless_chat_trans/interface.py:1467
 msgid "开启后朗读格式为\"玩家名 说：消息内容\"，关闭后只朗读消息内容"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1435
+#: modless_chat_trans/interface.py:1482
 msgid "测试朗读"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1457
+#: modless_chat_trans/interface.py:1504
 msgid "依赖库导入失败，TTS 功能不可用"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1553 modless_chat_trans/interface.py:1554
+#: modless_chat_trans/interface.py:1600 modless_chat_trans/interface.py:1601
 msgid "自动（根据目标语言）"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1557
+#: modless_chat_trans/interface.py:1604
 msgid "⚠ 语音列表加载失败，将使用默认语音"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1584
+#: modless_chat_trans/interface.py:1631
 #, python-brace-format
 msgid "已加载 {} 种语音，保存设置后启动翻译生效"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1598
+#: modless_chat_trans/interface.py:1645
 msgid "TTS 不可用"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1599
+#: modless_chat_trans/interface.py:1646
 #, python-brace-format
 msgid "TTS 依赖库未安装或导入失败：{}"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1618
+#: modless_chat_trans/interface.py:1665
 msgid "你好，这是一条来自ModlessChatTrans的TTS朗读测试消息。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1676
+#: modless_chat_trans/interface.py:1723
 msgid "测试完成"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1677
+#: modless_chat_trans/interface.py:1724
 msgid "TTS 朗读测试已完成，请检查声音输出"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1686
+#: modless_chat_trans/interface.py:1733
 msgid "测试失败"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1687
+#: modless_chat_trans/interface.py:1734
 #, python-brace-format
 msgid "TTS 朗读测试失败：{}"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4684
+#: modless_chat_trans/interface.py:4673
 msgid "⚠ 更新依赖不可用"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2026
+#: modless_chat_trans/interface.py:2073
 msgid "上下文翻译设置"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2037
+#: modless_chat_trans/interface.py:2084
 msgid "上下文分割策略："
 msgstr ""
 
-#: modless_chat_trans/interface.py:2039
+#: modless_chat_trans/interface.py:2086
 msgid "不启用"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2040
+#: modless_chat_trans/interface.py:2087
 msgid "固定长度"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2041
+#: modless_chat_trans/interface.py:2088
 msgid "基于时间跨度"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2045
+#: modless_chat_trans/interface.py:2092
 msgid ""
 "配置如何管理上下文对话。\n"
 "- 不启用：不保存任何上下文\n"
@@ -1122,93 +1121,73 @@ msgid ""
 "- 基于时间跨度：在设定的时间跨度内视为同一对话"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2059
+#: modless_chat_trans/interface.py:2106
 msgid "最大保留历史条数："
 msgstr ""
 
-#: modless_chat_trans/interface.py:2065
+#: modless_chat_trans/interface.py:2112
 msgid "最多保留的历史对话条数（0 表示无限制）"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2079
+#: modless_chat_trans/interface.py:2126
 msgid "时间跨度阈值(秒)："
 msgstr ""
 
-#: modless_chat_trans/interface.py:2085
+#: modless_chat_trans/interface.py:2132
 msgid ""
 "超过此时长（秒）没有新消息，则视为新对话。\n"
 "仅在“基于时间跨度”策略下生效。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:2099
-msgid "分块截断大小："
-msgstr ""
-
-#: modless_chat_trans/interface.py:2102
-msgid "自动"
-msgstr ""
-
-#: modless_chat_trans/interface.py:2104
-msgid "自定义"
-msgstr ""
-
-#: modless_chat_trans/interface.py:2114
-msgid ""
-"分块截断大小：\n"
-"- 自动：自动计算为最大保留历史条数的一半\n"
-"- 关闭：传统逐条滑动窗口\n"
-"- 自定义：设置具体的截断大小"
-msgstr ""
-
-#: modless_chat_trans/interface.py:4724
+#: modless_chat_trans/interface.py:4713
 msgid "缓存管理"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4736
+#: modless_chat_trans/interface.py:4725
 msgid "清除缓存："
 msgstr ""
 
-#: modless_chat_trans/interface.py:4737
+#: modless_chat_trans/interface.py:4726
 msgid "清理不常用缓存"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1821 modless_chat_trans/interface.py:1842
-#: modless_chat_trans/interface.py:4756
+#: modless_chat_trans/interface.py:1868 modless_chat_trans/interface.py:1889
+#: modless_chat_trans/interface.py:4745
 msgid "清理失败"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4757
+#: modless_chat_trans/interface.py:4746
 #, python-brace-format
 msgid "查询缓存时出错：{}"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1852 modless_chat_trans/interface.py:4768
+#: modless_chat_trans/interface.py:1899 modless_chat_trans/interface.py:4757
 msgid "无需清理"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4769
+#: modless_chat_trans/interface.py:4758
 msgid "没有不常用的缓存条目，所有缓存都曾被使用过。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1832 modless_chat_trans/interface.py:4781
+#: modless_chat_trans/interface.py:1879 modless_chat_trans/interface.py:4770
 msgid "确认清理"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4782
+#: modless_chat_trans/interface.py:4771
 #, python-brace-format
 msgid "将清理 {} 条不常用缓存条目（从未被读取），总计 {} 条中保留 {} 条。此操作不可恢复。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1862 modless_chat_trans/interface.py:4791
+#: modless_chat_trans/interface.py:1909 modless_chat_trans/interface.py:4780
 msgid "清理成功"
 msgstr ""
 
-#: modless_chat_trans/interface.py:4792
+#: modless_chat_trans/interface.py:4781
 #, python-brace-format
 msgid "已清理 {} 条不常用缓存条目"
 msgstr ""
 
-#: modless_chat_trans/interface.py:5241
+#: modless_chat_trans/interface.py:5230
 msgid "上下文翻译"
 msgstr ""
 
@@ -1228,108 +1207,108 @@ msgstr ""
 msgid "朗读"
 msgstr ""
 
-#: main.py:207 main.py:230
+#: main.py:206 main.py:229
 msgid "翻译失败，未生成翻译结果。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1059
+#: modless_chat_trans/interface.py:1106
 msgid "Yandex Folder ID："
 msgstr ""
 
-#: modless_chat_trans/interface.py:1061
+#: modless_chat_trans/interface.py:1108
 msgid "仅 Yandex Cloud 需要"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1064
+#: modless_chat_trans/interface.py:1111
 msgid "Azure 区域（可选）："
 msgstr ""
 
-#: modless_chat_trans/interface.py:1066
+#: modless_chat_trans/interface.py:1113
 msgid "仅区域或多服务 Azure 资源需要"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1463
+#: modless_chat_trans/interface.py:1510
 msgid "Pre-TTS："
 msgstr ""
 
-#: modless_chat_trans/interface.py:1468
+#: modless_chat_trans/interface.py:1515
 msgid "预合成热词音频"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1480
+#: modless_chat_trans/interface.py:1527
 msgid "停止"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1485
+#: modless_chat_trans/interface.py:1532
 msgid "清除音频"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1493
+#: modless_chat_trans/interface.py:1540
 msgid ""
 "扫描翻译缓存中的热门译文并预合成音频，避免重复合成以减少加载时间。\n"
 "朗读时自动使用已预合成的音频，未命中则正常合成。\n"
 "开启\"朗读玩家名\"时不可用。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1505 modless_chat_trans/interface.py:1756
+#: modless_chat_trans/interface.py:1552 modless_chat_trans/interface.py:1803
 msgid "手动预合成热门音频，朗读时自动命中"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1713 modless_chat_trans/interface.py:1741
+#: modless_chat_trans/interface.py:1760 modless_chat_trans/interface.py:1788
 msgid "开启\"朗读玩家名\"后，Pre-TTS 不可用"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1734
+#: modless_chat_trans/interface.py:1781
 #, python-brace-format
 msgid "正在预合成 {}/{}..."
 msgstr ""
 
-#: modless_chat_trans/interface.py:1751
+#: modless_chat_trans/interface.py:1798
 #, python-brace-format
 msgid "本次预合成 {} 条，跳过 {} 条；共 {} 条音频（{:.1f} MB）"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1765 modless_chat_trans/interface.py:1776
+#: modless_chat_trans/interface.py:1812 modless_chat_trans/interface.py:1823
 msgid "Pre-TTS 不可用"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1766
+#: modless_chat_trans/interface.py:1813
 msgid "Pre-TTS 引擎加载失败"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1777
+#: modless_chat_trans/interface.py:1824
 msgid "配置尚未初始化"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1789
+#: modless_chat_trans/interface.py:1836
 msgid "Pre-TTS 失败"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1790
+#: modless_chat_trans/interface.py:1837
 msgid "启动预合成失败（TTS 依赖不可用或已在运行）"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1803
+#: modless_chat_trans/interface.py:1850
 msgid "正在扫描翻译缓存..."
 msgstr ""
 
-#: modless_chat_trans/interface.py:1812
+#: modless_chat_trans/interface.py:1859
 msgid "正在停止..."
 msgstr ""
 
-#: modless_chat_trans/interface.py:1833
+#: modless_chat_trans/interface.py:1880
 msgid "将清除所有已预合成的 Pre-TTS 音频。此操作不可恢复。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1843
+#: modless_chat_trans/interface.py:1890
 msgid "清除 Pre-TTS 音频时出错"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1853
+#: modless_chat_trans/interface.py:1900
 msgid "尚未预合成任何 Pre-TTS 音频"
 msgstr ""
 
-#: modless_chat_trans/interface.py:1863
+#: modless_chat_trans/interface.py:1910
 #, python-brace-format
 msgid "已清除 {} 条 Pre-TTS 音频"
 msgstr ""
@@ -1338,15 +1317,15 @@ msgstr ""
 msgid "翻译超时，请稍后重试。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:834
+#: modless_chat_trans/interface.py:881
 msgid "最大输出Token数："
 msgstr ""
 
-#: modless_chat_trans/interface.py:3162
+#: modless_chat_trans/interface.py:3154
 msgid "消息分类设置"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3169
+#: modless_chat_trans/interface.py:3161
 msgid ""
 "决定每条聊天按玩家消息还是服务器消息处理。\n"
 "\n"
@@ -1356,71 +1335,71 @@ msgid ""
 "Jev 基于语义理解，规则难以识别的复杂情况都能正确判断。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3189
+#: modless_chat_trans/interface.py:3181
 msgid "内置规则"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3190
+#: modless_chat_trans/interface.py:3182
 msgid "不联网，不增加任何延迟"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3191
+#: modless_chat_trans/interface.py:3183
 msgid "Jev 模型判定"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3192
+#: modless_chat_trans/interface.py:3184
 msgid "需要配置 Jev 服务，会增加少量延迟"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3217
+#: modless_chat_trans/interface.py:3209
 msgid "分类方式"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3226
+#: modless_chat_trans/interface.py:3218
 msgid "Jev 服务配置"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3258 modless_chat_trans/interface.py:3359
+#: modless_chat_trans/interface.py:3250 modless_chat_trans/interface.py:3351
 msgid "TypeSafe 官方"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3243
+#: modless_chat_trans/interface.py:3235
 msgid "请输入 Jev 服务商的 API Key"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3250
+#: modless_chat_trans/interface.py:3242
 msgid "模型："
 msgstr ""
 
-#: modless_chat_trans/interface.py:3256
+#: modless_chat_trans/interface.py:3248
 msgid "端点："
 msgstr ""
 
-#: modless_chat_trans/interface.py:3273
+#: modless_chat_trans/interface.py:3265
 msgid "请求超时："
 msgstr ""
 
-#: modless_chat_trans/interface.py:3278
+#: modless_chat_trans/interface.py:3270
 msgid " 秒"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3422
+#: modless_chat_trans/interface.py:3414
 msgid "未填写 API Key：启动后将回退到内置规则判定。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:5244
+#: modless_chat_trans/interface.py:5233
 msgid "消息分类"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3193
+#: modless_chat_trans/interface.py:3185
 msgid "混合模式"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3194
+#: modless_chat_trans/interface.py:3186
 msgid "先用更宽松的规则初筛，减少 Jev 请求"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3203
+#: modless_chat_trans/interface.py:3195
 #, python-brace-format
 msgid ""
 "内置规则：速度快、不联网\n"
@@ -1437,35 +1416,51 @@ msgid ""
 "减少不必要的 Jev 请求"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3232
+#: modless_chat_trans/interface.py:3224
 msgid "接口格式："
 msgstr ""
 
-#: modless_chat_trans/interface.py:3234
+#: modless_chat_trans/interface.py:3226
 msgid "Jev 标准格式"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3265
+#: modless_chat_trans/interface.py:3257
 msgid "账号 ID："
 msgstr ""
 
-#: modless_chat_trans/interface.py:3267
+#: modless_chat_trans/interface.py:3259
 msgid "请输入 Cloudflare 账号 ID"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3286
+#: modless_chat_trans/interface.py:3278
 msgid "使用其他兼容接口时，请填写该平台的 API Key、模型和完整端点。"
 msgstr ""
 
-#: modless_chat_trans/interface.py:3414
+#: modless_chat_trans/interface.py:3406
 msgid "未填写 Cloudflare 账号 ID：启动后将回退到内置规则判定。"
 msgstr ""
 
-#: main.py:213
+#: main.py:212
 msgid "翻译完成，但复制到剪切板失败，请手动复制："
 msgstr ""
 
 #: modless_chat_trans/web_display.py:84
 #, python-brace-format
 msgid "端口 {port} 已被其他程序占用，网页服务启动失败"
+msgstr ""
+
+#: modless_chat_trans/interface.py:434
+msgid "跳过同语种消息翻译"
+msgstr ""
+
+#: modless_chat_trans/interface.py:437
+msgid "当消息本身已是目标语言时跳过翻译，直接显示原文"
+msgstr ""
+
+#: modless_chat_trans/interface.py:456
+msgid "过滤乱码与非语言内容"
+msgstr ""
+
+#: modless_chat_trans/interface.py:459
+msgid "丢弃键盘乱敲等乱码消息；纯链接与颜文字将跳过翻译且不进行语音朗读，纯坐标与数字跳过翻译但正常朗读"
 msgstr ""

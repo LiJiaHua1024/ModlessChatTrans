@@ -298,6 +298,105 @@ class LanguageDetectorTests(unittest.TestCase):
             if not expected_pt:
                 self.assertEqual(res.source_language, expected_src, f"{service} {text!r} -> {res}")
 
+        # Real lect end-to-end check on inspect_message_for_skip:
+        # 1) Keyboard mashing -> discard; 2) MC acronyms (und_Zyyy) -> never discarded;
+        # 3) Same-language Chinese -> passthrough with TTS enabled; 4) Stylized target -> fail-open.
+        self.assertEqual(
+            ld.inspect_message_for_skip("asdfghjkl", "Simplified Chinese", detector=real_detector).action,
+            "discard",
+        )
+        for legit in ("gg", "wp", "afk", "brb", "idk", "thx", "wtf", "lol", "2v1", "1hp", "nehter", "bridghe [ls"):
+            dec = ld.inspect_message_for_skip(legit, "Simplified Chinese", detector=real_detector)
+            self.assertNotEqual(dec.action, "discard", f"Legitimate MC chat {legit!r} was discarded: {dec}")
+
+        cn_dec = ld.inspect_message_for_skip("你好，大家一起玩吧", "简体中文", detector=real_detector)
+        self.assertEqual(cn_dec.action, "passthrough")
+        self.assertFalse(cn_dec.skip_tts)
+        self.assertEqual(cn_dec.reason, "same_language")
+
+        stylized_dec = ld.inspect_message_for_skip("你好，大家一起玩吧", "东北话", detector=real_detector)
+        self.assertEqual(stylized_dec.action, "translate")
+
+    def test_resolve_target_language_labels_exact_and_fail_open(self):
+        self.assertEqual(ld.resolve_target_language_labels("Simplified Chinese", FAKE_LABELS), frozenset({"zho_Hans"}))
+        self.assertEqual(ld.resolve_target_language_labels("Chinese (Simplified)", FAKE_LABELS), frozenset({"zho_Hans"}))
+        self.assertEqual(ld.resolve_target_language_labels("简体中文", FAKE_LABELS), frozenset({"zho_Hans"}))
+        self.assertEqual(ld.resolve_target_language_labels("zh-CHS", FAKE_LABELS), frozenset({"zho_Hans"}))
+        self.assertEqual(ld.resolve_target_language_labels("Traditional Chinese", FAKE_LABELS), frozenset({"zho_Hant"}))
+        self.assertEqual(ld.resolve_target_language_labels("繁体中文", FAKE_LABELS), frozenset({"zho_Hant"}))
+        self.assertEqual(ld.resolve_target_language_labels("中文", FAKE_LABELS), frozenset({"zho_Hans", "zho_Hant"}))
+        self.assertEqual(ld.resolve_target_language_labels("English", FAKE_LABELS), frozenset({"eng_Latn"}))
+        self.assertEqual(ld.resolve_target_language_labels("美式英语", FAKE_LABELS), frozenset({"eng_Latn"}))
+        self.assertEqual(ld.resolve_target_language_labels("日本語", FAKE_LABELS), frozenset({"jpn_Jpan"}))
+        self.assertEqual(ld.resolve_target_language_labels("한국어", FAKE_LABELS), frozenset({"kor_Hang"}))
+        self.assertEqual(ld.resolve_target_language_labels("Русский", FAKE_LABELS), frozenset({"rus_Cyrl"}))
+
+        # Stylized / bilingual / free-form instructions must fail-open (empty set)
+        for freeform in ("东北话", "文言文", "中英双语", "简体中文（保留英文术语）", "", "auto"):
+            self.assertEqual(
+                ld.resolve_target_language_labels(freeform, FAKE_LABELS),
+                frozenset(),
+                f"Expected fail-open empty set for {freeform!r}",
+            )
+
+    def test_inspect_message_for_skip_dispositions(self):
+        # Pure URL -> passthrough, skip_tts=True (does not even invoke detector)
+        fake_det = FakeDetector(FakeDetection("eng_Latn", 0.99))
+        for url in ("https://discord.gg/abc123", "www.example.com/test", "discord.gg/mc"):
+            dec = ld.inspect_message_for_skip(url, "Simplified Chinese", detector=fake_det)
+            self.assertEqual(dec.action, "passthrough", url)
+            self.assertTrue(dec.skip_tts, url)
+            self.assertEqual(dec.reason, "pure_url")
+        self.assertEqual(len(fake_det.calls), 0)
+
+        # Pure coordinates / numbers -> passthrough, skip_tts=False (normal TTS)
+        for coord in ("123 -64 456", "-1024 72 305", "666", "0, 64, 0"):
+            dec = ld.inspect_message_for_skip(coord, "Simplified Chinese", detector=fake_det)
+            self.assertEqual(dec.action, "passthrough", coord)
+            self.assertFalse(dec.skip_tts, coord)
+            self.assertEqual(dec.reason, "pure_number_or_coord")
+        self.assertEqual(len(fake_det.calls), 0)
+
+        # Kaomoji & pure symbols -> passthrough, skip_tts=True
+        for kaomoji in ("(╯°□°）╯︵ ┻━┻", "¯\\_(ツ)_/¯", "(´・ω・`)", "QAQ", "OwO", "^_^", ":)", "???", "<3", "o7"):
+            dec = ld.inspect_message_for_skip(kaomoji, "Simplified Chinese", detector=fake_det)
+            self.assertEqual(dec.action, "passthrough", kaomoji)
+            self.assertTrue(dec.skip_tts, kaomoji)
+            self.assertEqual(dec.reason, "kaomoji_or_symbols")
+        self.assertEqual(len(fake_det.calls), 0)
+
+        # Keyboard mash (zxx_Zxxx >= 0.85, has letters, non-URL) -> discard
+        mash_det = FakeDetector(FakeDetection("zxx_Zxxx", 0.96, is_reliable=False, is_noise=True))
+        dec_mash = ld.inspect_message_for_skip("asdfghjkl", "Simplified Chinese", detector=mash_det)
+        self.assertEqual(dec_mash.action, "discard")
+        self.assertTrue(dec_mash.skip_tts)
+        self.assertEqual(dec_mash.reason, "keyboard_mash")
+
+        # und_Zyyy acronym (gg / afk) -> MUST translate, never discard
+        und_det = FakeDetector(FakeDetection("und_Zyyy", 0.99, is_reliable=False, is_noise=True))
+        dec_und = ld.inspect_message_for_skip("afk", "Simplified Chinese", detector=und_det)
+        self.assertEqual(dec_und.action, "translate")
+
+        # Same-language high confidence -> passthrough, skip_tts=False
+        same_det = FakeDetector(FakeDetection("zho_Hans", 0.98, is_reliable=True))
+        dec_same = ld.inspect_message_for_skip("你好世界", "Simplified Chinese", detector=same_det)
+        self.assertEqual(dec_same.action, "passthrough")
+        self.assertFalse(dec_same.skip_tts)
+        self.assertEqual(dec_same.reason, "same_language")
+
+        # Romanized Chinese -> NOT skipped
+        rom_det = FakeDetector(FakeDetection("zho_Latn", 0.99, is_reliable=True, is_romanized=True))
+        dec_rom = ld.inspect_message_for_skip("ni bie da wo", "Simplified Chinese", detector=rom_det)
+        self.assertEqual(dec_rom.action, "translate")
+
+        # Disabled switches -> never invoke detector, always translate
+        dec_off = ld.inspect_message_for_skip(
+            "https://discord.gg/abc", "Simplified Chinese",
+            skip_same_language=False, filter_non_linguistic=False, detector=fake_det,
+        )
+        self.assertEqual(dec_off.action, "translate")
+        self.assertEqual(len(fake_det.calls), 0)
+
 
 if __name__ == "__main__":
     unittest.main()

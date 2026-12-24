@@ -10,14 +10,13 @@ msgstr ""
 "POT-Creation-Date: 2025-08-14 17:16+0800\n"
 "PO-Revision-Date: 2026-02-12 16:33+0800\n"
 "Last-Translator: GPT-5 <noreply@example.com>\n"
-"Language-Team: Portuguese (Brazil)\n"
 "Language: pt_BR\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: Portuguese (Brazil)\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"Generated-By: Babel 2.17.0\n"
-"X-Generator: Poedit 3.8\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
 
 #: templates/index.html:8
 msgid "消息翻译结果"
@@ -42,8 +41,8 @@ msgstr "Mostrar tradução"
 #: main.py:100
 msgid "要发送的消息翻译完成，翻译结果已复制到剪切板"
 msgstr ""
-"A tradução da mensagem a ser enviada foi concluída; o resultado foi copiado "
-"para a área de transferência."
+"A tradução da mensagem a ser enviada foi concluída; o resultado foi "
+"copiado para a área de transferência."
 
 #: modless_chat_trans/interface.py:126 modless_chat_trans/interface.py:2374
 msgid "下载失败"
@@ -76,8 +75,8 @@ msgstr "Codificação do log:"
 #: modless_chat_trans/interface.py:200
 msgid "建议选择自动检测（auto），如果无效可以尝试手动指定GBK等编码"
 msgstr ""
-"Recomenda-se selecionar detecção automática (auto); se não funcionar, tente "
-"especificar manualmente uma codificação como GBK."
+"Recomenda-se selecionar detecção automática (auto); se não funcionar, "
+"tente especificar manualmente uma codificação como GBK."
 
 #: modless_chat_trans/interface.py:210
 msgid "监控模式："
@@ -112,29 +111,28 @@ msgstr "Filtrar mensagens do servidor"
 #: modless_chat_trans/interface.py:237
 msgid "不翻译不带玩家名称的服务器消息（系统消息）"
 msgstr ""
-"Não traduzir mensagens do servidor sem nome de jogador (mensagens do sistema)"
+"Não traduzir mensagens do servidor sem nome de jogador (mensagens do "
+"sistema)"
 
 #: modless_chat_trans/interface.py:242
 msgid "替换乱码字符"
 msgstr "Substituir caracteres ilegíveis"
 
 #: modless_chat_trans/interface.py:244
-msgid ""
-"将乱码字符（\\ufffd\\ufffd）替换为用于Minecraft格式化代码的分节符§（\\u00A7）"
+msgid "将乱码字符（\\ufffd\\ufffd）替换为用于Minecraft格式化代码的分节符§（\\u00A7）"
 msgstr ""
-"Substituir os caracteres corrompidos (\\ufffd\\ufffd) pelo sinal de seção § "
-"(\\u00A7) usado nos códigos de formatação do Minecraft"
+"Substituir os caracteres corrompidos (\\ufffd\\ufffd) pelo sinal de seção"
+" § (\\u00A7) usado nos códigos de formatação do Minecraft"
 
 #: modless_chat_trans/interface.py:263 modless_chat_trans/interface.py:991
 msgid "请输入源语言（格式不限，AI可智能识别；留空则自动检测）"
 msgstr ""
-"Insira o idioma de origem (formato livre; a IA reconhece automaticamente; "
-"deixe em branco para detecção automática)"
+"Insira o idioma de origem (formato livre; a IA reconhece automaticamente;"
+" deixe em branco para detecção automática)"
 
 #: modless_chat_trans/interface.py:270 modless_chat_trans/interface.py:998
 msgid "请输入目标语言（格式不限，AI可智能识别）"
-msgstr ""
-"Insira o idioma de destino (formato livre; a IA reconhece automaticamente)"
+msgstr "Insira o idioma de destino (formato livre; a IA reconhece automaticamente)"
 
 #: modless_chat_trans/interface.py:284 modless_chat_trans/interface.py:1012
 msgid "请选择源语言"
@@ -210,10 +208,11 @@ msgid ""
 "优点：提供更高质量的翻译\n"
 "缺点：一定程度增加token消耗，响应延迟提高"
 msgstr ""
-"Ativar a estratégia de tradução com Cadeia de Pensamento (Chain of Thought)\n"
+"Ativar a estratégia de tradução com Cadeia de Pensamento (Chain of "
+"Thought)\n"
 "Vantagens: fornece traduções de maior qualidade\n"
-"Desvantagens: aumenta, em certa medida, o consumo de tokens e a latência de "
-"resposta"
+"Desvantagens: aumenta, em certa medida, o consumo de tokens e a latência "
+"de resposta"
 
 #: modless_chat_trans/interface.py:649 modless_chat_trans/interface.py:2377
 msgid "关闭"
@@ -304,6 +303,7 @@ msgid "确认覆盖"
 msgstr "Confirmar substituição"
 
 #: modless_chat_trans/interface.py:1290
+#, python-brace-format
 msgid "源术语 \"{}\" 已存在，是否覆盖？"
 msgstr "O termo de origem “{}” já existe. Deseja substituí-lo?"
 
@@ -316,6 +316,7 @@ msgid "添加"
 msgstr "Adicionar"
 
 #: modless_chat_trans/interface.py:1308
+#, python-brace-format
 msgid "术语{}成功"
 msgstr "Termo {} com sucesso"
 
@@ -326,6 +327,7 @@ msgid "删除成功"
 msgstr "Excluído com sucesso"
 
 #: modless_chat_trans/interface.py:1339
+#, python-brace-format
 msgid "术语 \"{}\" 已删除"
 msgstr "O termo “{}” foi excluído"
 
@@ -352,6 +354,7 @@ msgid "清空成功"
 msgstr "Limpeza concluída"
 
 #: modless_chat_trans/interface.py:1386
+#, python-brace-format
 msgid "已清空 {} 个术语"
 msgstr "Foram limpos {} termos"
 
@@ -387,8 +390,8 @@ msgstr "Links de acesso à Web"
 #: modless_chat_trans/interface.py:1565
 msgid "请通过以下任一链接打开网页界面，查看翻译并即时发送消息"
 msgstr ""
-"Abra a interface web por qualquer um dos links abaixo para ver as traduções "
-"e enviar mensagens em tempo real"
+"Abra a interface web por qualquer um dos links abaixo para ver as "
+"traduções e enviar mensagens em tempo real"
 
 #: modless_chat_trans/interface.py:1619
 msgid "已启动"
@@ -473,6 +476,7 @@ msgid "发现新版本"
 msgstr "Nova versão encontrada"
 
 #: modless_chat_trans/interface.py:2031
+#, python-brace-format
 msgid "创建更新对话框时出错: {}"
 msgstr "Erro ao criar a caixa de diálogo de atualização: {}"
 
@@ -539,6 +543,7 @@ msgid "取消"
 msgstr "Cancelar"
 
 #: modless_chat_trans/interface.py:2225
+#, python-brace-format
 msgid "正在下载版本 {}..."
 msgstr "Baixando a versão {}..."
 
@@ -567,6 +572,7 @@ msgid "检测中..."
 msgstr "Verificando..."
 
 #: modless_chat_trans/interface.py:2289
+#, python-brace-format
 msgid "{} 线程下载"
 msgstr "Download com {} threads"
 
@@ -575,22 +581,27 @@ msgid "单线程下载"
 msgstr "Download com um único thread"
 
 #: modless_chat_trans/interface.py:2340
+#, python-brace-format
 msgid "{} 秒"
 msgstr "{} s"
 
 #: modless_chat_trans/interface.py:2345
+#, python-brace-format
 msgid "{} 分 {} 秒"
 msgstr "{} min {} s"
 
 #: modless_chat_trans/interface.py:2347
+#, python-brace-format
 msgid "{} 分钟"
 msgstr "{} minutos"
 
 #: modless_chat_trans/interface.py:2352
+#, python-brace-format
 msgid "{} 小时 {} 分"
 msgstr "{} h {} min"
 
 #: modless_chat_trans/interface.py:2354
+#, python-brace-format
 msgid "{} 小时"
 msgstr "{} horas"
 
@@ -675,9 +686,11 @@ msgid "设置已保存"
 msgstr "Configurações salvas"
 
 #: modless_chat_trans/interface.py:2585
+#, python-brace-format
 msgid "界面语言已设置为 {}，重启后生效。"
 msgstr ""
-"O idioma da interface foi definido como {}; entrará em vigor após reiniciar."
+"O idioma da interface foi definido como {}; entrará em vigor após "
+"reiniciar."
 
 #: modless_chat_trans/interface.py:2603
 msgid "更新器未初始化"
@@ -688,6 +701,7 @@ msgid "检查更新失败"
 msgstr "Falha ao verificar atualizações"
 
 #: modless_chat_trans/interface.py:2656
+#, python-brace-format
 msgid "错误: {}"
 msgstr "Erro: {}"
 
@@ -696,6 +710,7 @@ msgid "未知版本"
 msgstr "Versão desconhecida"
 
 #: modless_chat_trans/interface.py:2686
+#, python-brace-format
 msgid ""
 "最新版本: {}\n"
 "当前版本: v{}\n"
@@ -712,6 +727,7 @@ msgid "您是最新的"
 msgstr "Você já está na versão mais recente"
 
 #: modless_chat_trans/interface.py:2700
+#, python-brace-format
 msgid "当前版本 v{} 已是最新版本"
 msgstr "A versão atual v{} já é a mais recente"
 
@@ -720,6 +736,7 @@ msgid "下载完成"
 msgstr "Download concluído"
 
 #: modless_chat_trans/interface.py:2760
+#, python-brace-format
 msgid ""
 "更新文件已下载到:\n"
 "{}\n"
@@ -764,13 +781,13 @@ msgid "语言加载错误"
 msgstr "Erro ao carregar idiomas"
 
 #: modless_chat_trans/interface.py:3098
+#, python-brace-format
 msgid "获取支持语言失败 ({service_id}): {error_msg}"
 msgstr "Falha ao obter idiomas suportados ({service_id}): {error_msg}"
 
 #: modless_chat_trans/message_processor.py:249
 msgid "翻译失败：请求次数过多，请稍后重试。"
-msgstr ""
-"Falha na tradução: solicitações em excesso; tente novamente mais tarde."
+msgstr "Falha na tradução: solicitações em excesso; tente novamente mais tarde."
 
 #: modless_chat_trans/message_processor.py:252
 msgid "翻译失败：服务器错误，请稍后重试。"
@@ -854,8 +871,8 @@ msgid ""
 "如果选择\"使用正则表达式\"，则按正则表达式匹配；\n"
 "否则按关键词匹配（消息包含任意关键词即命中）。"
 msgstr ""
-"A lista negra de conteúdo de mensagens é usada para filtrar mensagens com "
-"conteúdo específico.\n"
+"A lista negra de conteúdo de mensagens é usada para filtrar mensagens com"
+" conteúdo específico.\n"
 "Se selecionar \"Usar expressão regular\", a correspondência será por "
 "regex；\n"
 "caso contrário, por palavra-chave (a mensagem é atingida se contiver "
@@ -931,8 +948,8 @@ msgstr "A lista negra de usuários está vazia; não é necessário limpar"
 #: modless_chat_trans/interface.py:2010
 msgid "确定要清空所有用户黑名单吗？此操作不可恢复。"
 msgstr ""
-"Tem certeza de que deseja limpar toda a lista negra de usuários? Esta ação "
-"não pode ser desfeita."
+"Tem certeza de que deseja limpar toda a lista negra de usuários? Esta "
+"ação não pode ser desfeita."
 
 #: modless_chat_trans/interface.py:2021
 #, python-brace-format
@@ -1003,11 +1020,15 @@ msgstr "Troca Direta (Usar reserva imediatamente se o principal falhar)"
 
 #: modless_chat_trans/interface.py:886
 msgid "重试耗尽后切换（主模型重试全部失败后使用备用）"
-msgstr "Troca após esgotamento (Usar reserva após principal falhar em todas as tentativas)"
+msgstr ""
+"Troca após esgotamento (Usar reserva após principal falhar em todas as "
+"tentativas)"
 
 #: modless_chat_trans/interface.py:887
 msgid "首次失败竞速（主模型首次失败后并发竞速）"
-msgstr "Corrida na 1ª Falha (Corrida simultânea após a primeira falha do principal)"
+msgstr ""
+"Corrida na 1ª Falha (Corrida simultânea após a primeira falha do "
+"principal)"
 
 #: modless_chat_trans/interface.py:888
 msgid "始终竞速（始终并发请求两者取最快）"
@@ -1072,7 +1093,9 @@ msgstr "Ler Nome do Jogador:"
 
 #: modless_chat_trans/interface.py:1344
 msgid "开启后朗读格式为\"玩家名 说：消息内容\"，关闭后只朗读消息内容"
-msgstr "Se ativado, lê: \"Jogador diz: Mensagem\". Desativado, lê apenas a mensagem."
+msgstr ""
+"Se ativado, lê: \"Jogador diz: Mensagem\". Desativado, lê apenas a "
+"mensagem."
 
 #: modless_chat_trans/interface.py:1359
 msgid "测试朗读"
@@ -1159,7 +1182,8 @@ msgstr ""
 "Configure como gerenciar conversas de contexto.\n"
 "- Desativado: Não salva nenhum contexto.\n"
 "- Comprimento fixo: Mantém um número fixo de registros históricos.\n"
-"- Baseado em intervalo de tempo: Considerada a mesma conversa dentro do intervalo definido."
+"- Baseado em intervalo de tempo: Considerada a mesma conversa dentro do "
+"intervalo definido."
 
 #: modless_chat_trans/interface.py:1744
 msgid "最大保留历史条数："
@@ -1178,7 +1202,8 @@ msgid ""
 "超过此时长（秒）没有新消息，则视为新对话。\n"
 "仅在“基于时间跨度”策略下生效。"
 msgstr ""
-"Se não houver nova mensagem por esta duração (segundos), é considerado uma nova conversa.\n"
+"Se não houver nova mensagem por esta duração (segundos), é considerado "
+"uma nova conversa.\n"
 "Eficaz apenas na estratégia \"Baseado em intervalo de tempo\"."
 
 #: modless_chat_trans/interface.py:1784
@@ -1201,7 +1226,8 @@ msgid ""
 "- 自定义：设置具体的截断大小"
 msgstr ""
 "Tamanho do truncamento de pedaço:\n"
-"- Auto: Calculado automaticamente como metade dos registros históricos mantidos.\n"
+"- Auto: Calculado automaticamente como metade dos registros históricos "
+"mantidos.\n"
 "- Desligado: Janela deslizante item por item tradicional.\n"
 "- Personalizado: Define um tamanho de truncamento específico."
 
@@ -1241,7 +1267,9 @@ msgstr "Confirmar limpeza"
 #: modless_chat_trans/interface.py:4144
 #, python-brace-format
 msgid "将清理 {} 条不常用缓存条目（从未被读取），总计 {} 条中保留 {} 条。此操作不可恢复。"
-msgstr "Irá limpar {} entradas de cache não utilizadas (nunca lidas), mantendo {} do total de {}. Esta operação é irreversível."
+msgstr ""
+"Irá limpar {} entradas de cache não utilizadas (nunca lidas), mantendo {}"
+" do total de {}. Esta operação é irreversível."
 
 #: modless_chat_trans/interface.py:4153
 msgid "清理成功"
@@ -1305,11 +1333,18 @@ msgid ""
 "扫描翻译缓存中的热门译文并预合成音频，避免重复合成以减少加载时间。\n"
 "朗读时自动使用已预合成的音频，未命中则正常合成。\n"
 "开启\"朗读玩家名\"时不可用。"
-msgstr "Verifica traduções populares no cache e pré-sintetiza o áudio para evitar síntese repetida e reduzir o tempo de carregamento.\nUsa automaticamente o áudio pré-sintetizado durante a leitura; volta à síntese normal em caso de falha.\nIndisponível quando \"Ler nome do jogador\" está ativado."
+msgstr ""
+"Verifica traduções populares no cache e pré-sintetiza o áudio para evitar"
+" síntese repetida e reduzir o tempo de carregamento.\n"
+"Usa automaticamente o áudio pré-sintetizado durante a leitura; volta à "
+"síntese normal em caso de falha.\n"
+"Indisponível quando \"Ler nome do jogador\" está ativado."
 
 #: modless_chat_trans/interface.py:1470 modless_chat_trans/interface.py:1719
 msgid "手动预合成热门音频，朗读时自动命中"
-msgstr "Pré-sintetizar manualmente o áudio popular; usado automaticamente durante a leitura"
+msgstr ""
+"Pré-sintetizar manualmente o áudio popular; usado automaticamente durante"
+" a leitura"
 
 #: modless_chat_trans/interface.py:1676 modless_chat_trans/interface.py:1704
 msgid "开启\"朗读玩家名\"后，Pre-TTS 不可用"
@@ -1343,7 +1378,9 @@ msgstr "Falha no Pre-TTS"
 
 #: modless_chat_trans/interface.py:1753
 msgid "启动预合成失败（TTS 依赖不可用或已在运行）"
-msgstr "Falha ao iniciar a pré-síntese (dependências de TTS indisponíveis ou já em execução)"
+msgstr ""
+"Falha ao iniciar a pré-síntese (dependências de TTS indisponíveis ou já "
+"em execução)"
 
 #: modless_chat_trans/interface.py:1766
 msgid "正在扫描翻译缓存..."
@@ -1355,7 +1392,9 @@ msgstr "Parando..."
 
 #: modless_chat_trans/interface.py:1796
 msgid "将清除所有已预合成的 Pre-TTS 音频。此操作不可恢复。"
-msgstr "Todos os áudios Pre-TTS pré-sintetizados serão apagados. Esta operação não pode ser desfeita."
+msgstr ""
+"Todos os áudios Pre-TTS pré-sintetizados serão apagados. Esta operação "
+"não pode ser desfeita."
 
 #: modless_chat_trans/interface.py:1806
 msgid "清除 Pre-TTS 音频时出错"
@@ -1497,7 +1536,9 @@ msgstr "Modo híbrido"
 
 #: modless_chat_trans/interface.py:3194
 msgid "先用更宽松的规则初筛，减少 Jev 请求"
-msgstr "Faça uma triagem inicial com regras mais flexíveis para reduzir as solicitações ao Jev"
+msgstr ""
+"Faça uma triagem inicial com regras mais flexíveis para reduzir as "
+"solicitações ao Jev"
 
 #: modless_chat_trans/interface.py:3203
 #, python-brace-format
@@ -1516,7 +1557,8 @@ msgid ""
 "减少不必要的 Jev 请求"
 msgstr ""
 "Regras integradas: rápidas e sem acesso à internet\n"
-"Casos complexos que as regras não reconhecem podem ser classificados incorretamente\n"
+"Casos complexos que as regras não reconhecem podem ser classificados "
+"incorretamente\n"
 "\n"
 "Classificação pelo modelo Jev:\n"
 "Usa compreensão semântica e classifica corretamente até casos complexos\n"
@@ -1525,7 +1567,8 @@ msgstr ""
 "Após {count} falhas consecutivas, o Jev é pausado por {seconds} segundos\n"
 "\n"
 "Modo híbrido:\n"
-"Faz a triagem com regras mais flexíveis e identifica muitas mensagens do sistema\n"
+"Faz a triagem com regras mais flexíveis e identifica muitas mensagens do "
+"sistema\n"
 "Reduz solicitações desnecessárias ao Jev"
 
 #: modless_chat_trans/interface.py:3232
@@ -1546,18 +1589,47 @@ msgstr "Digite o ID da sua conta Cloudflare"
 
 #: modless_chat_trans/interface.py:3286
 msgid "使用其他兼容接口时，请填写该平台的 API Key、模型和完整端点。"
-msgstr "Para outras APIs compatíveis, informe a chave de API, o modelo e o endpoint completo do provedor."
+msgstr ""
+"Para outras APIs compatíveis, informe a chave de API, o modelo e o "
+"endpoint completo do provedor."
 
 #: modless_chat_trans/interface.py:3414
 msgid "未填写 Cloudflare 账号 ID：启动后将回退到内置规则判定。"
-msgstr "ID da conta Cloudflare não informado: as regras integradas serão usadas após a inicialização."
+msgstr ""
+"ID da conta Cloudflare não informado: as regras integradas serão usadas "
+"após a inicialização."
 
 #: main.py:213
 msgid "翻译完成，但复制到剪切板失败，请手动复制："
-msgstr "Tradução concluída, mas falhou ao copiar para a área de transferência. Copie manualmente:"
+msgstr ""
+"Tradução concluída, mas falhou ao copiar para a área de transferência. "
+"Copie manualmente:"
 
 #: modless_chat_trans/web_display.py:84
 #, python-brace-format
 msgid "端口 {port} 已被其他程序占用，网页服务启动失败"
-msgstr "A porta {port} já está em uso por outro programa, falha ao iniciar o serviço web"
+msgstr ""
+"A porta {port} já está em uso por outro programa, falha ao iniciar o "
+"serviço web"
+
+#: modless_chat_trans/interface.py:434
+msgid "跳过同语种消息翻译"
+msgstr "Ignorar tradução de mensagens no mesmo idioma"
+
+#: modless_chat_trans/interface.py:437
+msgid "当消息本身已是目标语言时跳过翻译，直接显示原文"
+msgstr ""
+"Ignorar a tradução e exibir o texto original quando a mensagem já estiver"
+" no idioma de destino"
+
+#: modless_chat_trans/interface.py:456
+msgid "过滤乱码与非语言内容"
+msgstr "Filtrar texto aleatório e conteúdo não linguístico"
+
+#: modless_chat_trans/interface.py:459
+msgid "丢弃键盘乱敲等乱码消息；纯链接与颜文字将跳过翻译且不进行语音朗读，纯坐标与数字跳过翻译但正常朗读"
+msgstr ""
+"Descartar mensagens de digitação aleatória ou sem sentido; ignorar "
+"tradução e leitura por voz para links puros e kaomoji, e ignorar apenas a"
+" tradução mantendo a leitura para coordenadas e números puros"
 

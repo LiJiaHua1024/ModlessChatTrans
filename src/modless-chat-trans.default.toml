@@ -7,6 +7,8 @@ log-encoding = "auto"
 monitor-mode = "compatible"
 filter-server-messages = false
 replace-garbled-chars = false
+skip-same-language = true
+filter-non-linguistic = true
 source-language = "English"
 target-language = "Simplified Chinese"
 

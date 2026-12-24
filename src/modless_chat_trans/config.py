@@ -111,6 +111,8 @@ class MessageCaptureConfig(BaseConfigModel):
     monitor_mode: MonitorMode
     filter_server_messages: bool
     replace_garbled_chars: bool
+    skip_same_language: bool = True
+    filter_non_linguistic: bool = True
     source_language: str
     target_language: str
 

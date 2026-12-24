@@ -10,14 +10,13 @@ msgstr ""
 "POT-Creation-Date: 2025-08-14 17:16+0800\n"
 "PO-Revision-Date: 2026-02-12 16:33+0800\n"
 "Last-Translator: GPT-5 <noreply@example.com>\n"
-"Language-Team: Chinese (Taiwan)\n"
 "Language: zh_TW\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: Chinese (Taiwan)\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"Generated-By: Babel 2.17.0\n"
-"X-Generator: Poedit 3.8\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
 
 #: templates/index.html:8
 msgid "消息翻译结果"
@@ -112,12 +111,8 @@ msgid "替换乱码字符"
 msgstr "替換亂碼字元"
 
 #: modless_chat_trans/interface.py:244
-msgid ""
-"将乱码字符（\\ufffd\\ufffd）替换为用于Minecraft格式化代码的分节符§"
-"（\\u00A7）"
-msgstr ""
-"將亂碼字元（\\ufffd\\ufffd）替換為用於 Minecraft 格式化代碼的分節符號 §"
-"（\\u00A7）"
+msgid "将乱码字符（\\ufffd\\ufffd）替换为用于Minecraft格式化代码的分节符§（\\u00A7）"
+msgstr "將亂碼字元（\\ufffd\\ufffd）替換為用於 Minecraft 格式化代碼的分節符號 §（\\u00A7）"
 
 #: modless_chat_trans/interface.py:263 modless_chat_trans/interface.py:991
 msgid "请输入源语言（格式不限，AI可智能识别；留空则自动检测）"
@@ -294,6 +289,7 @@ msgid "确认覆盖"
 msgstr "確認覆蓋"
 
 #: modless_chat_trans/interface.py:1290
+#, python-brace-format
 msgid "源术语 \"{}\" 已存在，是否覆盖？"
 msgstr "來源術語「{}」已存在，是否覆蓋？"
 
@@ -306,6 +302,7 @@ msgid "添加"
 msgstr "新增"
 
 #: modless_chat_trans/interface.py:1308
+#, python-brace-format
 msgid "术语{}成功"
 msgstr "術語{}成功"
 
@@ -315,6 +312,7 @@ msgid "删除成功"
 msgstr "刪除成功"
 
 #: modless_chat_trans/interface.py:1339
+#, python-brace-format
 msgid "术语 \"{}\" 已删除"
 msgstr "術語「{}」已刪除"
 
@@ -339,6 +337,7 @@ msgid "清空成功"
 msgstr "清空成功"
 
 #: modless_chat_trans/interface.py:1386
+#, python-brace-format
 msgid "已清空 {} 个术语"
 msgstr "已清空 {} 個術語"
 
@@ -456,6 +455,7 @@ msgid "发现新版本"
 msgstr "發現新版本"
 
 #: modless_chat_trans/interface.py:2031
+#, python-brace-format
 msgid "创建更新对话框时出错: {}"
 msgstr "建立更新對話方塊時發生錯誤：{}"
 
@@ -522,6 +522,7 @@ msgid "取消"
 msgstr "取消"
 
 #: modless_chat_trans/interface.py:2225
+#, python-brace-format
 msgid "正在下载版本 {}..."
 msgstr "正在下載版本 {}..."
 
@@ -550,6 +551,7 @@ msgid "检测中..."
 msgstr "檢測中..."
 
 #: modless_chat_trans/interface.py:2289
+#, python-brace-format
 msgid "{} 线程下载"
 msgstr "{} 執行緒下載"
 
@@ -558,22 +560,27 @@ msgid "单线程下载"
 msgstr "單執行緒下載"
 
 #: modless_chat_trans/interface.py:2340
+#, python-brace-format
 msgid "{} 秒"
 msgstr "{} 秒"
 
 #: modless_chat_trans/interface.py:2345
+#, python-brace-format
 msgid "{} 分 {} 秒"
 msgstr "{} 分 {} 秒"
 
 #: modless_chat_trans/interface.py:2347
+#, python-brace-format
 msgid "{} 分钟"
 msgstr "{} 分鐘"
 
 #: modless_chat_trans/interface.py:2352
+#, python-brace-format
 msgid "{} 小时 {} 分"
 msgstr "{} 小時 {} 分"
 
 #: modless_chat_trans/interface.py:2354
+#, python-brace-format
 msgid "{} 小时"
 msgstr "{} 小時"
 
@@ -658,6 +665,7 @@ msgid "设置已保存"
 msgstr "設定已儲存"
 
 #: modless_chat_trans/interface.py:2585
+#, python-brace-format
 msgid "界面语言已设置为 {}，重启后生效。"
 msgstr "介面語言已設定為 {}，重新啟動後生效。"
 
@@ -670,6 +678,7 @@ msgid "检查更新失败"
 msgstr "檢查更新失敗"
 
 #: modless_chat_trans/interface.py:2656
+#, python-brace-format
 msgid "错误: {}"
 msgstr "錯誤：{}"
 
@@ -678,6 +687,7 @@ msgid "未知版本"
 msgstr "未知版本"
 
 #: modless_chat_trans/interface.py:2686
+#, python-brace-format
 msgid ""
 "最新版本: {}\n"
 "当前版本: v{}\n"
@@ -694,6 +704,7 @@ msgid "您是最新的"
 msgstr "已是最新版本"
 
 #: modless_chat_trans/interface.py:2700
+#, python-brace-format
 msgid "当前版本 v{} 已是最新版本"
 msgstr "目前版本 v{} 已是最新版本"
 
@@ -702,6 +713,7 @@ msgid "下载完成"
 msgstr "下載完成"
 
 #: modless_chat_trans/interface.py:2760
+#, python-brace-format
 msgid ""
 "更新文件已下载到:\n"
 "{}\n"
@@ -746,6 +758,7 @@ msgid "语言加载错误"
 msgstr "語言載入錯誤"
 
 #: modless_chat_trans/interface.py:3098
+#, python-brace-format
 msgid "获取支持语言失败 ({service_id}): {error_msg}"
 msgstr "取得支援語言失敗（{service_id}）：{error_msg}"
 
@@ -1275,7 +1288,10 @@ msgid ""
 "扫描翻译缓存中的热门译文并预合成音频，避免重复合成以减少加载时间。\n"
 "朗读时自动使用已预合成的音频，未命中则正常合成。\n"
 "开启\"朗读玩家名\"时不可用。"
-msgstr "掃描翻譯緩存中的熱門譯文並預合成音頻，避免重複合成以減少加載時間。\n朗讀時自動使用已預合成的音頻，未命中則正常合成。\n開啟\"朗讀玩家名\"時不可用。"
+msgstr ""
+"掃描翻譯緩存中的熱門譯文並預合成音頻，避免重複合成以減少加載時間。\n"
+"朗讀時自動使用已預合成的音頻，未命中則正常合成。\n"
+"開啟\"朗讀玩家名\"時不可用。"
 
 #: modless_chat_trans/interface.py:1470 modless_chat_trans/interface.py:1719
 msgid "手动预合成热门音频，朗读时自动命中"
@@ -1522,4 +1538,20 @@ msgstr "翻譯完成，但複製到剪貼簿失敗，請手動複製："
 #, python-brace-format
 msgid "端口 {port} 已被其他程序占用，网页服务启动失败"
 msgstr "連接埠 {port} 已被其他程式佔用，網頁服務啟動失敗"
+
+#: modless_chat_trans/interface.py:434
+msgid "跳过同语种消息翻译"
+msgstr "略過同語種訊息翻譯"
+
+#: modless_chat_trans/interface.py:437
+msgid "当消息本身已是目标语言时跳过翻译，直接显示原文"
+msgstr "當訊息本身已是目標語言時略過翻譯，直接顯示原文"
+
+#: modless_chat_trans/interface.py:456
+msgid "过滤乱码与非语言内容"
+msgstr "過濾亂碼與非語言內容"
+
+#: modless_chat_trans/interface.py:459
+msgid "丢弃键盘乱敲等乱码消息；纯链接与颜文字将跳过翻译且不进行语音朗读，纯坐标与数字跳过翻译但正常朗读"
+msgstr "丟棄鍵盤亂敲等亂碼訊息；純連結與顏文字將略過翻譯且不進行語音朗讀，純座標與數字略過翻譯但正常朗讀"
 
