@@ -299,6 +299,9 @@ def start_translation(config):
         threading.Thread(target=ensure_litellm_loaded, daemon=True).start()
     if ServiceType.TRADITIONAL in services_to_load:
         threading.Thread(target=ensure_ts_loaded, daemon=True).start()
+    if _needs_traditional_auto_detector(config):
+        from modless_chat_trans.language_detector import preload_language_detector
+        preload_language_detector()
 
 
 def run_scheduled_update_check(update_check_func, cfg):
@@ -334,6 +337,30 @@ def _dismiss_nuitka_splash():
         pass
 
 
+def _is_auto_lang(language: str | None) -> bool:
+    cleaned = (language or "").strip().lower()
+    return not cleaned or cleaned == "auto"
+
+
+def _needs_traditional_auto_detector(cfg) -> bool:
+    """判断当前配置是否启用了传统翻译的 auto 源语言检测。"""
+    from modless_chat_trans.config import ServiceType
+
+    if (
+        cfg.player_translation.service_type == ServiceType.TRADITIONAL
+        and _is_auto_lang(cfg.message_capture.source_language)
+    ):
+        return True
+    send_cfg = cfg.send_translation if cfg.send_translation_independent else cfg.player_translation
+    if (
+        send_cfg is not None
+        and send_cfg.service_type == ServiceType.TRADITIONAL
+        and _is_auto_lang(cfg.message_send.source_language)
+    ):
+        return True
+    return False
+
+
 def _start_background_preload(cfg):
     """
     主窗口显示后，在后台线程按配置预加载翻译服务与 TTS 依赖。
@@ -355,6 +382,9 @@ def _start_background_preload(cfg):
                 ensure_litellm_loaded()
             if ServiceType.TRADITIONAL in services_to_load:
                 ensure_ts_loaded()
+            if _needs_traditional_auto_detector(cfg):
+                from modless_chat_trans.language_detector import preload_language_detector
+                preload_language_detector()
         except Exception as _preload_exc:
             from modless_chat_trans.logger import logger
             logger.warning(f"[Startup] Translation service preload failed: {_preload_exc}")

@@ -7,6 +7,7 @@ from types import SimpleNamespace
 from urllib.parse import quote
 
 import modless_chat_trans.translator as translator_module
+from modless_chat_trans.language_detector import SourceLanguageResolution
 from modless_chat_trans.translator import Translator
 
 
@@ -219,6 +220,108 @@ class TraditionalRequestTests(unittest.TestCase):
 
         self.assertIn("en-US", languages)
         self.assertIn("zh-Hant", languages)
+
+    def test_iflyrec_paid_auto_resolves_via_lect_and_sends_signed_request(self):
+        encoded_result = base64.b64encode(
+            json.dumps({"trans_result": {"dst": "你好世界"}}).encode("utf-8")
+        ).decode("ascii")
+        http = self.install_http({
+            "header": {"code": 0},
+            "payload": {"result": {"text": encoded_result}},
+        })
+        original_resolver = translator_module.resolve_traditional_source_language
+        seen = []
+
+        def fake_resolver(text, **kwargs):
+            seen.append((text, kwargs))
+            return SourceLanguageResolution(
+                source_language="en",
+                passthrough=False,
+                detected_label="eng_Latn",
+                confidence=0.98,
+                reason="detected",
+            )
+
+        translator_module.resolve_traditional_source_language = fake_resolver
+        self.addCleanup(
+            setattr,
+            translator_module,
+            "resolve_traditional_source_language",
+            original_resolver,
+        )
+
+        result = make_translator(api_key="app:api:secret")._execute_traditional_translation(
+            "hello world", "Iflyrec", "auto", "zh"
+        )
+
+        self.assertEqual(result, "你好世界")
+        self.assertTrue(seen[0][1]["requires_explicit_source"])
+        self.assertEqual(http.calls[0][2]["json"]["parameter"]["its"]["from"], "en")
+        self.assertEqual(http.calls[0][2]["json"]["parameter"]["its"]["to"], "cn")
+
+    def test_free_traditional_auto_passes_explicit_source_from_lect(self):
+        original_resolver = translator_module.resolve_traditional_source_language
+        original_translate_text = translator_module.ts.translate_text
+        ts_calls = []
+
+        translator_module.resolve_traditional_source_language = lambda *args, **kwargs: (
+            SourceLanguageResolution(
+                source_language="ja",
+                passthrough=False,
+                detected_label="jpn_Jpan",
+                confidence=0.99,
+                reason="detected",
+            )
+        )
+        translator_module.ts.translate_text = lambda text, **kwargs: (
+            ts_calls.append((text, kwargs)) or "你好"
+        )
+        self.addCleanup(
+            setattr,
+            translator_module,
+            "resolve_traditional_source_language",
+            original_resolver,
+        )
+        self.addCleanup(
+            setattr,
+            translator_module.ts,
+            "translate_text",
+            original_translate_text,
+        )
+
+        result = make_translator(api_key=None)._execute_traditional_translation(
+            "こんにちは", "Youdao", "auto", "zh-CHS"
+        )
+
+        self.assertEqual(result, "你好")
+        self.assertEqual(ts_calls[0][1]["from_language"], "ja")
+        self.assertEqual(ts_calls[0][1]["to_language"], "zh-CHS")
+
+    def test_traditional_auto_same_language_passthrough_skips_network(self):
+        original_resolver = translator_module.resolve_traditional_source_language
+        translator_module.resolve_traditional_source_language = lambda *args, **kwargs: (
+            SourceLanguageResolution(
+                source_language="zh",
+                passthrough=True,
+                detected_label="zho_Hans",
+                confidence=0.99,
+                reason="same_language",
+            )
+        )
+        self.addCleanup(
+            setattr,
+            translator_module,
+            "resolve_traditional_source_language",
+            original_resolver,
+        )
+        http = self.install_http({})
+
+        result = make_translator(api_key="app:api:secret")._execute_traditional_translation(
+            "你好世界", "Iflyrec", "auto", "zh"
+        )
+
+        self.assertEqual(result, "你好世界")
+        self.assertEqual(len(http.calls), 0)
 
 
 if __name__ == "__main__":

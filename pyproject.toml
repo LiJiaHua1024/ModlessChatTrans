@@ -7,7 +7,7 @@ name = "ModlessChatTrans"
 version = "3.3.6"
 description = "A tool that provides real-time chat translation for Minecraft players without requiring any mods."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "GPL-3.0-or-later"
 authors = [
   { name="LiJiaHua1024", email="minecraft_benli@163.com" },
@@ -22,8 +22,8 @@ dependencies = [
     "packaging~=26.3",
     "setuptools>=61.0",
     "urllib3>=2.6.3",
-    "litellm>=1.74.3,<1.84.0; python_version < '3.10'",
-    "litellm>=1.101.2,<1.102.0; python_version >= '3.10'",
+    "litellm>=1.101.2,<1.102.0",
+    "lect>=0.5.0",
     "markdown>=3.8.2",
     "pydantic>=2.11.7",
     "pydantic-settings>=2.10.1",

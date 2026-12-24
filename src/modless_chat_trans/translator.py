@@ -28,6 +28,7 @@ import lazy_loader as lazy
 from modless_chat_trans.logger import logger
 from modless_chat_trans.config import ServiceType, FallbackStrategy
 from modless_chat_trans.glossary_patterns import VARIABLE_PATTERN
+from modless_chat_trans.language_detector import resolve_traditional_source_language
 
 
 def _http():
@@ -311,6 +312,22 @@ class _LazyLanguageDict(dict):
 
 
 service_supported_languages = _LazyLanguageDict()
+
+
+def get_traditional_language_codes(service: str) -> list[str]:
+    """返回传统服务商支持的具体语言码（不含 auto），不触发在线拉取。
+
+    若 UI 已成功加载并缓存该服务的语言列表，则优先使用缓存；
+    否则直接回退内置 `TRADITIONAL_LANGUAGE_FALLBACKS`，避免阻塞翻译热路径。
+    """
+    cached = dict.get(service_supported_languages, service)
+    if cached:
+        return [code for code in cached if str(code).strip().lower() != "auto"]
+    service_lower = (service or "").strip().lower()
+    for key, langs in dict.items(service_supported_languages):
+        if str(key).strip().lower() == service_lower and langs:
+            return [code for code in langs if str(code).strip().lower() != "auto"]
+    return list(TRADITIONAL_LANGUAGE_FALLBACKS.get(service_lower, ()))
 
 
 class Translator:
@@ -1163,6 +1180,24 @@ class Translator:
             "sogou": self._translate_sogou,
             "iflyrec": self._translate_iflyrec,
         }
+
+        if self._is_auto_language(source_language):
+            requires_explicit_source = bool(traditional_api_key and service_lower == "iflyrec")
+            resolution = resolve_traditional_source_language(
+                text,
+                service=service or service_lower,
+                target_language=target_language,
+                supported_languages=get_traditional_language_codes(service or service_lower),
+                requires_explicit_source=requires_explicit_source,
+                wait_timeout=min(self.timeout, 5.0) if requires_explicit_source else 0.0,
+            )
+            if resolution.passthrough:
+                logger.debug(
+                    f"Skipping traditional translation for '{service}' ({resolution.reason}): "
+                    f"label={resolution.detected_label} prob={resolution.confidence:.3f}"
+                )
+                return text
+            source_language = resolution.source_language
 
         if traditional_api_key and service_lower in dispatch_map:
             return dispatch_map[service_lower](text, traditional_api_key, source_language, target_language)
